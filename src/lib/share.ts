@@ -29,3 +29,13 @@ export interface PortalData {
   inbox?: { url: string; key: string };
 }
 export interface StatusData { v: 1; name: string; url: string; uptime: number; series: number[]; at: string }
+
+/** Sends a copy of a message by e-mail through FormSubmit (no account: the first message asks the owner to confirm once). */
+export function emailCopy(to: string, subject: string, fields: Record<string, string>) {
+  if (!to) return Promise.resolve();
+  return fetch(`https://formsubmit.co/ajax/${encodeURIComponent(to)}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({ _subject: subject, _template: "table", _captcha: "false", ...fields }),
+  }).then(() => undefined, () => undefined);
+}

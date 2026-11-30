@@ -226,7 +226,7 @@ grant insert on public.stack_inbox to anon;
 }
 
 /** HTML form to paste on the website: each message becomes a prospect in Stack. */
-export function contactSnippet(url: string, key: string) {
+export function contactSnippet(url: string, key: string, notifyEmail = "") {
   return `<form id="contact-stack">
   <input name="name" placeholder="Votre nom" required>
   <input name="email" type="email" placeholder="Votre email" required>
@@ -243,7 +243,8 @@ document.getElementById("contact-stack").addEventListener("submit", async (e) =>
     headers: { apikey: "${key}", "Content-Type": "application/json", Prefer: "return=minimal" },
     body: JSON.stringify({ kind: "contact", name: f.get("name"), email: f.get("email"), message: f.get("message") }),
   });
-  if (r.ok) { e.target.reset(); document.getElementById("contact-stack-ok").hidden = false; }
+  if (r.ok) { e.target.reset(); document.getElementById("contact-stack-ok").hidden = false; }${notifyEmail ? `
+  fetch("https://formsubmit.co/ajax/${encodeURIComponent(notifyEmail)}", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ _subject: "Nouveau message du site", _template: "table", _captcha: "false", Nom: f.get("name"), Email: f.get("email"), Message: f.get("message") }) });` : ""}
 });
 </script>`;
 }

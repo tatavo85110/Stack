@@ -79,8 +79,8 @@ export function SyncCard() {
           <details className="rounded-xl border border-line p-4">
             <summary className="cursor-pointer text-sm font-semibold">Formulaire de contact de ton site (les messages deviennent des prospects)</summary>
             <p className="mt-2 text-xs text-ink-2">Colle ce code dans la page contact de ton site. Chaque message arrive dans Stack comme prospect, à l&apos;ouverture de l&apos;appli.</p>
-            <pre className="mt-2 max-h-48 overflow-auto rounded-lg bg-muted p-3 text-[11px]">{contactSnippet(settings.supabaseUrl, settings.supabaseKey)}</pre>
-            <Button type="button" className="mt-2" onClick={() => { copy(contactSnippet(settings.supabaseUrl, settings.supabaseKey)); setMsg({ ok: true, text: "Code du formulaire copié." }); }}><Copy size={15} /> Copier le code</Button>
+            <pre className="mt-2 max-h-48 overflow-auto rounded-lg bg-muted p-3 text-[11px]">{contactSnippet(settings.supabaseUrl, settings.supabaseKey, settings.contactEmail)}</pre>
+            <Button type="button" className="mt-2" onClick={() => { copy(contactSnippet(settings.supabaseUrl, settings.supabaseKey, settings.contactEmail)); setMsg({ ok: true, text: "Code du formulaire copié." }); }}><Copy size={15} /> Copier le code</Button>
           </details>
         </div>
       )}

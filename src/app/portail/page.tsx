@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { CheckCircle2, Circle, ExternalLink, Send } from "lucide-react";
-import { unpack, type PortalData } from "@/lib/share";
+import { emailCopy, unpack, type PortalData } from "@/lib/share";
 import { pingUrl } from "@/lib/monitor";
 import { LogoIcon } from "@/components/Logo";
 import { Button, Card, Empty, Pill, Progress, inputCls } from "@/components/ui";
@@ -39,6 +39,7 @@ export default function Portail() {
           body: JSON.stringify({ kind: "demande", name: name || d.client, email: "", message: text.trim().slice(0, 5000), client_ref: d.client }),
         });
         if (!r.ok) throw new Error();
+        void emailCopy(d.email, `Nouvelle demande de ${name || d.client} (portail client)`, { Client: d.client, Nom: name || d.client, Demande: text.trim(), Stack: "https://tatavo85110.github.io/Stack/clients/demandes/" });
         setSent("ok");
         setText("");
       } catch {
