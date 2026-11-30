@@ -30,6 +30,7 @@ function PublicShell({ children }: { children: ReactNode }) {
 function Cockpit({ children, path }: { children: ReactNode; path: string }) {
   const [cmd, setCmd] = useState(false);
   const theme = useStack((s) => s.theme);
+  const newRequests = useStack((s) => s.requests.filter((r) => r.status === "Nouvelle").length);
   const toggleTheme = useStack((s) => s.toggleTheme);
   const hydrated = useHydrated();
   useMonitor();
@@ -76,6 +77,7 @@ function Cockpit({ children, path }: { children: ReactNode; path: string }) {
               )}
             >
               <Icon size={20} strokeWidth={2} />
+              {href === "/clients" && newRequests > 0 && <span className="absolute -top-1 -right-1 flex min-w-[18px] items-center justify-center rounded-full bg-down px-1 text-[10px] font-bold leading-[18px] text-white" aria-label={`${newRequests} nouvelle(s) demande(s)`}>{newRequests}</span>}
               <span className="pointer-events-none absolute left-14 z-20 rounded-lg bg-night px-2.5 py-1 text-xs font-semibold whitespace-nowrap text-white opacity-0 shadow-lg ring-1 ring-white/10 transition-opacity group-hover:opacity-100">
                 {label}
               </span>
@@ -149,8 +151,9 @@ function Cockpit({ children, path }: { children: ReactNode; path: string }) {
             const on = href === "/clients" ? path.startsWith("/clients") : isActive(href, path);
             return (
               <Link key={href} href={href} className={clsx("flex flex-col items-center gap-0.5 rounded-xl px-3 py-1.5 text-[11px] font-semibold transition-colors", on ? "text-bright" : "text-ink-2")}>
-                <span className={clsx("flex h-7 w-12 items-center justify-center rounded-full transition-colors", on && "bg-azure")}>
+                <span className={clsx("relative flex h-7 w-12 items-center justify-center rounded-full transition-colors", on && "bg-azure")}>
                   <Icon size={19} />
+                  {href === "/clients" && newRequests > 0 && <span className="absolute -top-1 right-0 flex min-w-[18px] items-center justify-center rounded-full bg-down px-1 text-[10px] font-bold leading-[18px] text-white" aria-label={`${newRequests} nouvelle(s) demande(s)`}>{newRequests}</span>}
                 </span>
                 {label}
               </Link>

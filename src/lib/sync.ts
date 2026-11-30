@@ -1,4 +1,5 @@
 "use client";
+import { notify } from "./monitor";
 import { createClient, type SupabaseClient, type Session } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import { useStack, publicData } from "./store";
@@ -169,6 +170,10 @@ export async function importInbox(sb: SupabaseClient) {
       st.addHistory(id, `Message du formulaire du site : ${m.message.slice(0, 300)}`);
     }
   }
+  const asks = (data as { kind: string; name: string; client_ref: string | null }[]).filter((m) => m.kind === "demande");
+  const leads = data.length - asks.length;
+  if (asks.length) notify(asks.length === 1 ? `Nouvelle demande de ${asks[0].name || asks[0].client_ref || "un client"}` : `${asks.length} nouvelles demandes clients`, "Depuis le portail client · à voir dans Stack");
+  if (leads) notify(leads === 1 ? "Nouveau message du site" : `${leads} nouveaux messages du site`, "Ajouté(s) en prospect dans Stack");
   await sb.from("stack_inbox").delete().in("id", (data as { id: number }[]).map((m) => m.id));
   return data.length;
 }
