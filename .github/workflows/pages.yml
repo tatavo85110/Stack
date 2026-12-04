@@ -3,6 +3,8 @@ name: Mise en ligne (GitHub Pages)
 on:
   push:
     branches: [main]
+    # The prospect data is read live by the app: no rebuild needed when it changes.
+    paths-ignore: ["prospection/**"]
   workflow_dispatch:
 
 permissions:

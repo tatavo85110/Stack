@@ -1,0 +1,100 @@
+{
+ "updatedAt": "2026-12-04T07:55:30.876Z",
+ "prospects": [
+  {
+   "company": "Atlantique Électricité Services (AES)",
+   "siren": "423395987",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Saint-Herblain (44800)",
+   "headcount": "20 à 49 sal.",
+   "site": "",
+   "domain": "aes44.fr",
+   "email": "contact@aes44.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "Électricien (installation électrique tous locaux), siège à Saint-Herblain, 20-49 salariés, qualifié Qualifelec. Aucun site internet trouvé : présence limitée aux annuaires (Pages Jaunes avec deux adresses différentes, Qualifelec). Le domaine aes44.fr existe pour l'email mais ne mène à aucun site. Angle : création d'un site vitrine mobile pour être trouvé sur « électricien Saint-Herblain » et recevoir des demandes de devis.",
+   "subject": "Atlantique Électricité Services (AES) : vous rendre plus facile à trouver en ligne",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "Teamelec",
+   "siren": "411799844",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Orvault (44700)",
+   "headcount": "3 à 5 sal.",
+   "site": "",
+   "domain": "",
+   "email": "team.elec44@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SAS d'électricité générale à Orvault (ZAC de la Pentecôte), créée en 1997, 3-5 salariés, CA ~750 k€ (2021), qualifiée Qualifelec IRVE. Aucun site trouvé, email Gmail générique. Angle : site vitrine + page bornes de recharge pour capter les demandes locales.",
+   "subject": "Teamelec : vous rendre plus facile à trouver en ligne",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "Charles Elec",
+   "siren": "994074938",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Carquefou (44470)",
+   "headcount": "0 sal. (créée en nov. 2025)",
+   "site": "",
+   "domain": "charles-elec.fr",
+   "email": "contact@charles-elec.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SAS créée le 17/11/2025 à Carquefou, président seul, qualifiée Qualifelec IRVE (probatoire). Le domaine charles-elec.fr existe mais n'affiche que la page d'attente LWS « site arrive bientôt ». Prospect très chaud : il a déjà prévu un site.",
+   "subject": "Charles Elec : vous rendre plus facile à trouver en ligne",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "Plenergie",
+   "siren": "520340225",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Saint-Herblain (44800)",
+   "headcount": "3 à 5 sal.",
+   "site": "",
+   "domain": "",
+   "email": "plenergie@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL d'électricité (aussi nom commercial Vestia Protect), Saint-Herblain, créée en 2010, 3-5 salariés, RGE + Qualifelec LCPT. Activités : électricité générale, LED, bornes, alarme, domotique. Présence : page Facebook seulement. Angle : site vitrine qui présente toutes ces activités.",
+   "subject": "Plenergie : vous rendre plus facile à trouver en ligne",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "Watt'Solutions",
+   "siren": "877490581",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Rezé (44400)",
+   "headcount": "3 à 5 sal.",
+   "site": "",
+   "domain": "",
+   "email": "fb.wattsolutions@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL d'électricité à Rezé, créée en 2019, 3-5 salariés, lauréate Initiative Nantes 2019, hébergée à Rezé Créatic, qualifiée Qualifelec IRVE. Aucun site trouvé. Adresse Gmail publiée par l'entreprise (contient des initiales : à valider).",
+   "subject": "Watt'Solutions : vous rendre plus facile à trouver en ligne",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Prêt"
+  }
+ ]
+}

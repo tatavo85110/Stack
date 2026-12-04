@@ -186,9 +186,11 @@ export const useStack = create<State>()(
       importProspects: (rows) => {
         const list = [...get().prospects];
         const low = (x?: string) => (x ?? "").trim().toLowerCase();
+        // A webmail domain (gmail.com…) is shared by many companies: never a duplicate key.
+        const key = (d?: string) => (/^(gmail|hotmail|outlook|live|yahoo|orange|wanadoo|free|sfr|laposte|icloud|bbox|neuf)\./i.test(low(d)) ? "" : low(d));
         let added = 0, updated = 0;
         for (const r of rows) {
-          const i = list.findIndex((p) => (r.domain && low(p.domain) === low(r.domain)) || (r.email && low(p.email) === low(r.email)) || (r.siren && p.siren === r.siren));
+          const i = list.findIndex((p) => (key(r.domain) && key(p.domain) === key(r.domain)) || (r.email && low(p.email) === low(r.email)) || (r.siren && p.siren === r.siren));
           if (i >= 0) {
             const p = list[i];
             const next = { ...p, status: rank(r.status) > rank(p.status) ? r.status : p.status, sentAt: p.sentAt || r.sentAt };

@@ -1,11 +1,11 @@
 "use client";
-import { useMemo, useRef, useState } from "react";
+import { useMemo, useState } from "react";
 import Link from "next/link";
-import { ExternalLink, FileSpreadsheet, Search, Trash2, UserPlus } from "lucide-react";
+import { ExternalLink, FileSpreadsheet, RefreshCw, Search, Trash2, UserPlus } from "lucide-react";
 import { useHydrated, useStack } from "@/lib/store";
 import type { Prospect, ProspectStatus } from "@/lib/types";
-import { prospectsFromXlsx } from "@/lib/xlsx";
-import { Button, Card, Empty, Field, Kpi, Modal, PageHeader, Pill, Segmented, inputCls } from "@/components/ui";
+import { EXCEL_URL, useProspectFeed } from "@/lib/prospectFeed";
+import { Button, ButtonLink, Card, Empty, Field, Kpi, Modal, PageHeader, Pill, Segmented, inputCls } from "@/components/ui";
 import { num, shortDate } from "@/lib/format";
 
 const STATUSES: ProspectStatus[] = ["Prêt", "Envoyé", "Réponse positive", "Réponse négative", "Désinscrit", "Adresse invalide", "Écarté"];
@@ -16,12 +16,11 @@ type View = "tous" | "aenvoyer" | "envoyes" | "reponses";
 
 export default function SuiviProspect() {
   const hydrated = useHydrated();
-  const { prospects, importProspects, updateProspect, removeProspect, prospectToClient } = useStack();
+  const { prospects, updateProspect, removeProspect, prospectToClient } = useStack();
   const [view, setView] = useState<View>("tous");
   const [q, setQ] = useState("");
   const [open, setOpen] = useState<Prospect | null>(null);
-  const [msg, setMsg] = useState("");
-  const fileRef = useRef<HTMLInputElement>(null);
+  const feed = useProspectFeed(hydrated);
 
   const sent = prospects.filter((p) => p.sentAt || !["Prêt", "Écarté"].includes(p.status));
   const answers = prospects.filter((p) => p.status === "Réponse positive" || p.status === "Réponse négative");
@@ -33,18 +32,6 @@ export default function SuiviProspect() {
     .filter((p) => (p.company + p.city + p.activity + p.domain).toLowerCase().includes(q.toLowerCase()))
     .sort((a, b) => (b.sentAt || b.addedAt).localeCompare(a.sentAt || a.addedAt)), [prospects, view, q]);
 
-  const onFile = async (f?: File) => {
-    if (!f) return;
-    try {
-      const rows = await prospectsFromXlsx(await f.arrayBuffer());
-      const r = importProspects(rows);
-      setMsg(`${r.added} prospect${r.added > 1 ? "s" : ""} ajouté${r.added > 1 ? "s" : ""}, ${r.updated} mis à jour. Les entreprises déjà connues ne sont jamais ajoutées deux fois.`);
-    } catch (e) {
-      setMsg(e instanceof Error ? e.message : "Import impossible.");
-    }
-    if (fileRef.current) fileRef.current.value = "";
-  };
-
   if (!hydrated) return null;
   return (
     <>
@@ -52,17 +39,17 @@ export default function SuiviProspect() {
         crumbs={[{ label: "Stack", href: "/" }, { label: "Suivi prospect" }]}
         title="Suivi prospect"
         actions={
-          <>
-            <input ref={fileRef} type="file" accept=".xlsx" hidden onChange={(e) => onFile(e.target.files?.[0])} />
-            <Button variant="primary" onClick={() => fileRef.current?.click()}><FileSpreadsheet size={16} /> Importer le tableau Excel</Button>
-          </>
+          <ButtonLink variant="primary" href={EXCEL_URL} external><FileSpreadsheet size={16} /> Ouvrir le tableau Excel</ButtonLink>
         }
       />
       <p className="-mt-3 mb-5 max-w-3xl text-sm text-ink-2">
-        Les PME de Loire-Atlantique repérées par la prospection automatique, en priorité celles qui n&apos;ont pas encore de site internet. Au plus 2 mails par jour, jamais deux fois à la même entreprise.
-        Les mails envoyés arrivent ici tout seuls quand la synchro est active ; sinon, importe le tableau <span className="font-semibold">matheostudio_prospection-suivi</span>.
+        Les entreprises de Loire-Atlantique sans site internet repérées par la prospection automatique. Au plus 2 mails par jour, jamais deux fois à la même entreprise.
+        Cette page est reliée au tableau Excel : chaque mail envoyé y apparaît tout seul, sans import.
       </p>
-      {msg && <p className="mb-4 rounded-xl bg-azure px-4 py-3 text-sm text-azure-text" role="status">{msg}</p>}
+      <p className="mb-4 inline-flex items-center gap-2 text-xs text-ink-2" role="status">
+        <RefreshCw size={13} className={feed.checkedAt ? "" : "animate-spin"} />
+        {feed.error ?? (feed.updatedAt ? `Relié au tableau · dernière mise à jour du tableau : ${new Date(feed.updatedAt).toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })} · vérifié toutes les minutes` : "Connexion au tableau…")}
+      </p>
 
       <div className="mb-5 grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Kpi tone="night" label="Mails envoyés" value={sent.length} hint={`${thisWeek} ces 7 derniers jours`} />
@@ -97,7 +84,7 @@ export default function SuiviProspect() {
                   <td className="px-5 py-3 text-ink-2">{p.sentAt ? shortDate(p.sentAt) : "—"}</td>
                 </tr>
               ))}
-              {!list.length && <tr><td colSpan={5} className="p-5"><Empty>{prospects.length ? "Aucun prospect ne correspond." : <>Aucun prospect pour l&apos;instant. <button className="font-semibold text-bright" onClick={() => fileRef.current?.click()}>Importe le tableau Excel</button> de la prospection.</>}</Empty></td></tr>}
+              {!list.length && <tr><td colSpan={5} className="p-5"><Empty>{prospects.length ? "Aucun prospect ne correspond." : "Aucun prospect pour l'instant : ils apparaîtront ici dès que le tableau en contiendra."}</Empty></td></tr>}
             </tbody>
           </table>
         </div>
