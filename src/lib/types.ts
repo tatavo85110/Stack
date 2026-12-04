@@ -65,7 +65,7 @@ export interface Client {
   phone2?: string;
   sector: string;
   stage: Stage;
-  source: "Bouche-à-oreille" | "Site web" | "LinkedIn" | "Malt" | "Réseau";
+  source: "Bouche-à-oreille" | "Site web" | "LinkedIn" | "Malt" | "Réseau" | "Prospection";
   since: string;
   firstContact: string;
   signedAt?: string;
@@ -127,3 +127,31 @@ export interface TimeEntry { id: string; projectId: string; label: string; date:
 export interface Todo { id: string; label: string; done: boolean }
 
 export interface Timer { projectId: string; label: string; startedAt: number }
+
+export type ProspectStatus = "Prêt" | "Envoyé" | "Réponse positive" | "Réponse négative" | "Désinscrit" | "Adresse invalide" | "Écarté";
+/** A company found and audited by the prospecting automation (one cold e-mail at most per company). */
+export interface Prospect {
+  id: string;
+  company: string;
+  siren: string;
+  /** "site" = audit of its website; "sans site" = no website of its own. */
+  kind: "site" | "sans site";
+  activity: string;
+  city: string;
+  headcount: string;
+  site: string;
+  /** Anti-duplicate key: the site's domain (or the e-mail's domain when there is no site). */
+  domain: string;
+  email: string;
+  score?: number;
+  scores?: { a11y?: number; mobile?: number; tech?: number };
+  issues: string[];
+  brief: string;
+  subject: string;
+  dataSource: string;
+  status: ProspectStatus;
+  sentAt?: string;
+  addedAt: string;
+  note?: string;
+  clientId?: string;
+}

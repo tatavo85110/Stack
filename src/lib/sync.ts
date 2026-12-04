@@ -162,7 +162,10 @@ export async function importInbox(sb: SupabaseClient) {
   const st = useStack.getState();
   for (const m of data as { id: number; kind: string; name: string; email: string; message: string; client_ref: string | null; created_at: string }[]) {
     const date = m.created_at.slice(0, 10);
-    if (m.kind === "demande") {
+    if (m.kind === "prospection") {
+      // Sent by the prospecting automation: the message is the prospect as JSON.
+      try { st.importProspects([JSON.parse(m.message)]); } catch {}
+    } else if (m.kind === "demande") {
       const c = st.clients.find((x) => x.name === m.client_ref);
       st.addRequest({ clientId: c?.id, from: m.name || m.client_ref || "Client", date, text: m.message, status: "Nouvelle" });
     } else {
@@ -171,7 +174,9 @@ export async function importInbox(sb: SupabaseClient) {
     }
   }
   const asks = (data as { kind: string; name: string; client_ref: string | null }[]).filter((m) => m.kind === "demande");
-  const leads = data.length - asks.length;
+  const mails = data.filter((m: { kind: string }) => m.kind === "prospection").length;
+  const leads = data.length - asks.length - mails;
+  if (mails) notify(mails === 1 ? "1 mail de prospection envoyé" : `${mails} mails de prospection envoyés`, "À voir dans Suivi prospect");
   if (asks.length) notify(asks.length === 1 ? `Nouvelle demande de ${asks[0].name || asks[0].client_ref || "un client"}` : `${asks.length} nouvelles demandes clients`, "Depuis le portail client · à voir dans Stack");
   if (leads) notify(leads === 1 ? "Nouveau message du site" : `${leads} nouveaux messages du site`, "Ajouté(s) en prospect dans Stack");
   await sb.from("stack_inbox").delete().in("id", (data as { id: number }[]).map((m) => m.id));
@@ -197,7 +202,7 @@ create policy "stack_state_owner" on public.stack_state for all to authenticated
 -- Boîte de réception : formulaire de contact du site et demandes des portails clients.
 create table if not exists public.stack_inbox (
   id bigint generated always as identity primary key,
-  kind text not null check (kind in ('contact', 'demande')),
+  kind text not null check (kind in ('contact', 'demande', 'prospection')),
   name text not null default '' check (length(name) < 200),
   email text not null default '' check (length(email) < 200),
   message text not null check (length(message) between 1 and 5000),
@@ -211,6 +216,10 @@ drop policy if exists "inbox_suppression" on public.stack_inbox;
 create policy "inbox_depot" on public.stack_inbox for insert to anon with check (true);
 create policy "inbox_lecture" on public.stack_inbox for select to authenticated using (true);
 create policy "inbox_suppression" on public.stack_inbox for delete to authenticated using (true);
+
+-- Mise à jour pour la prospection automatique (sans effet si déjà faite).
+alter table public.stack_inbox drop constraint if exists stack_inbox_kind_check;
+alter table public.stack_inbox add constraint stack_inbox_kind_check check (kind in ('contact', 'demande', 'prospection'));
 
 -- La date de mise à jour vient du serveur, pas de l'horloge de l'appareil.
 create or replace function public.stack_touch() returns trigger language plpgsql as $$

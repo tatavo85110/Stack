@@ -5,7 +5,7 @@ import type { Client, Stage } from "@/lib/types";
 import { Button, Field, inputCls } from "./ui";
 
 export const STAGES: Stage[] = ["Prospect", "Devis envoyé", "Signé", "Actif", "Perdu"];
-const SOURCES: Client["source"][] = ["Bouche-à-oreille", "Site web", "LinkedIn", "Malt", "Réseau"];
+const SOURCES: Client["source"][] = ["Bouche-à-oreille", "Site web", "LinkedIn", "Malt", "Réseau", "Prospection"];
 
 export function ClientForm({ initial, onDone, onDeleted }: { initial?: Client; onDone: () => void; onDeleted?: () => void }) {
   const { addClient, updateClient, removeClient } = useStack();

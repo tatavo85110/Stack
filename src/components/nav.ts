@@ -1,9 +1,10 @@
-import { Home, LayoutGrid, Users, FolderKanban, Link2, BarChart3, Globe, NotebookPen, Sparkles, MoreHorizontal } from "lucide-react";
+import { Home, LayoutGrid, Users, FolderKanban, Link2, BarChart3, Globe, NotebookPen, Sparkles, MoreHorizontal, Send } from "lucide-react";
 export const mainNav = [
   { href: "/", label: "Accueil", icon: Home },
   { href: "/applis", label: "Applis", icon: LayoutGrid },
   { href: "/clients", label: "Clients", icon: Users },
   { href: "/projets", label: "Projets", icon: FolderKanban },
+  { href: "/prospection", label: "Suivi prospect", icon: Send },
   { href: "/raccourcis", label: "Raccourcis", icon: Link2 },
   { href: "/site", label: "Mon site", icon: Globe },
   { href: "/notes", label: "Notes techniques", icon: NotebookPen },
@@ -23,6 +24,6 @@ export const PUBLIC_PAGES = ["/portail", "/statut"];
 export function isActive(href: string, path: string) {
   if (href === "/") return path === "/";
   if (href === "/clients" && path.startsWith("/clients/stats")) return false;
-  if (href === "/plus") return ["/plus", "/raccourcis", "/site", "/notes", "/assistant", "/reglages"].some((p) => path.startsWith(p));
+  if (href === "/plus") return ["/plus", "/prospection", "/raccourcis", "/site", "/notes", "/assistant", "/reglages"].some((p) => path.startsWith(p));
   return path === href || path.startsWith(href + "/");
 }

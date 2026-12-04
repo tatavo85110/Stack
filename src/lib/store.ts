@@ -2,7 +2,7 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import { useEffect, useState } from "react";
-import type { App, Check, Client, ClientRequest, Column, ContentItem, Project, ProjectTemplate, Settings, Shortcut, TechNote, TimeEntry, Timer, Todo } from "./types";
+import type { App, Check, Client, ClientRequest, Column, ContentItem, Project, ProjectTemplate, Prospect, Settings, Shortcut, TechNote, TimeEntry, Timer, Todo } from "./types";
 import { seedApps, seedClients, seedProjects, seedShortcuts, seedTime, seedTodos } from "./seed";
 
 export const uid = () => Math.random().toString(36).slice(2, 10);
@@ -25,6 +25,13 @@ interface State {
   templates: ProjectTemplate[];
   techNotes: TechNote[];
   morning: { date: string; text: string } | null;
+  prospects: Prospect[];
+  /** Adds prospects, skipping any company already known (same domain, e-mail or SIREN). Known ones get their status and date updated. */
+  importProspects: (rows: Omit<Prospect, "id" | "addedAt">[]) => { added: number; updated: number };
+  updateProspect: (id: string, p: Partial<Prospect>) => void;
+  removeProspect: (id: string) => void;
+  /** Creates a client (stage Prospect) from a prospect who answered, and links both. */
+  prospectToClient: (id: string) => string;
   setSettings: (s: Partial<Settings>) => void;
   recordCheck: (appId: string, c: Check) => void;
   addRequest: (r: Omit<ClientRequest, "id">) => void;
@@ -122,8 +129,9 @@ const empty = () => ({
   requests: [] as ClientRequest[],
   content: [] as ContentItem[],
   techNotes: [] as TechNote[],
+  prospects: [] as Prospect[],
 });
-export const DATA_KEYS = ["shortcuts", "apps", "clients", "projects", "time", "todos", "timer", "lastImport", "categories", "indyMonthly", "indySyncedAt", "widgets", "note", "settings", "requests", "content", "templates", "techNotes"] as const;
+export const DATA_KEYS = ["shortcuts", "apps", "clients", "projects", "time", "todos", "timer", "lastImport", "categories", "indyMonthly", "indySyncedAt", "widgets", "note", "settings", "requests", "content", "templates", "techNotes", "prospects"] as const;
 /** Keys and tokens: they stay on this device and are never put in backups or in the sync. */
 export const SECRET_SETTINGS = ["sentryToken", "vercelToken", "netlifyToken", "coolifyToken", "anthropicKey", "githubToken"] as const;
 
@@ -138,6 +146,10 @@ const DEFAULT_TEMPLATES: ProjectTemplate[] = [
   { id: "tpl-app", name: "Application web", tag: "Application web", days: 45, tasks: ["Cadrage et devis signé", "Modèle de données", "Maquettes", "Développement", "Tests", "Mise en production", "Suivi Sentry"] },
   { id: "tpl-maint", name: "Intervention maintenance", tag: "Maintenance", days: 3, tasks: ["Sauvegarde avant intervention", "Mises à jour", "Vérification du site", "Compte rendu au client"] },
 ];
+
+/** Order of the prospect statuses: an import never moves a prospect back. */
+const PROSPECT_ORDER = ["Prêt", "Écarté", "Envoyé", "Adresse invalide", "Réponse négative", "Réponse positive", "Désinscrit"];
+const rank = (s: string) => PROSPECT_ORDER.indexOf(s);
 
 /** Recomputes status, uptime and series of an app from its live checks. */
 function withCheck(a: App, c: Check): App {
@@ -171,6 +183,35 @@ export const useStack = create<State>()(
       settings: DEFAULT_SETTINGS,
       templates: DEFAULT_TEMPLATES,
       morning: null,
+      importProspects: (rows) => {
+        const list = [...get().prospects];
+        const low = (x?: string) => (x ?? "").trim().toLowerCase();
+        let added = 0, updated = 0;
+        for (const r of rows) {
+          const i = list.findIndex((p) => (r.domain && low(p.domain) === low(r.domain)) || (r.email && low(p.email) === low(r.email)) || (r.siren && p.siren === r.siren));
+          if (i >= 0) {
+            const p = list[i];
+            const next = { ...p, status: rank(r.status) > rank(p.status) ? r.status : p.status, sentAt: p.sentAt || r.sentAt };
+            if (next.status !== p.status || next.sentAt !== p.sentAt) { list[i] = next; updated++; }
+            continue;
+          }
+          list.unshift({ ...r, id: uid(), addedAt: today() });
+          added++;
+        }
+        set({ prospects: list });
+        return { added, updated };
+      },
+      updateProspect: (id, p) => set({ prospects: get().prospects.map((x) => (x.id === id ? { ...x, ...p } : x)) }),
+      removeProspect: (id) => set({ prospects: get().prospects.filter((x) => x.id !== id) }),
+      prospectToClient: (id) => {
+        const p = get().prospects.find((x) => x.id === id);
+        if (!p) return "";
+        if (p.clientId && get().clients.some((c) => c.id === p.clientId)) return p.clientId;
+        const cid = get().addClient({ name: p.company, contact: "", email: p.email, phone: "", sector: p.activity, source: "Prospection", stage: "Prospect" });
+        get().addHistory(cid, `Prospection : mail du ${p.sentAt || p.addedAt}, réponse positive. ${p.brief}`.slice(0, 600));
+        set({ prospects: get().prospects.map((x) => (x.id === id ? { ...x, clientId: cid, status: "Réponse positive" } : x)) });
+        return cid;
+      },
       setSettings: (x) => set({ settings: { ...get().settings, ...x } }),
       recordCheck: (appId, c) => set({ apps: get().apps.map((a) => (a.id === appId ? withCheck(a, c) : a)) }),
       addRequest: (r) => set({ requests: [{ ...r, id: uid() }, ...get().requests] }),
