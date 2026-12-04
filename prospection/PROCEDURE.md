@@ -21,6 +21,7 @@ Source unique : `candidats.json`. Le tableau Excel et la page « Suivi prospect 
 4. **Envoi** : prendre les 2 premiers candidats « Prêt » (ordre du fichier). Pour chacun :
    - re-vérifier Gmail `in:sent to:<adresse>` : s'il y a déjà un mail, passer en « Écarté » et prendre le suivant ;
    - `node generer.js mail <SIREN>` → envoyer avec Gmail `send_message` : `to`, `subject`, `htmlBody` = html, `body` = text, `includeSignature: true` ;
+   - ajouter le libellé Gmail **« Prospect »** au fil envoyé (`list_labels` pour trouver son id, puis `label_thread`) : les réponses de l'entreprise arrivent ainsi sous ce libellé ;
    - mettre `statut: "Envoyé"`, `date_envoi: "AAAA-MM-JJ"`, `gmail_id` dans `candidats.json`.
 5. `node generer.js` (régénère Excel + prospects.json + aperçu), puis commit et push sur `main` du dépôt tatavo85110/stack. Stack se met à jour tout seul en une minute.
 6. Copier `matheostudio_prospection-suivi.xlsx` dans `/mnt/project-files/prospection/` si ce dossier existe.
