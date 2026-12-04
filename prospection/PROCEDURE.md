@@ -1,6 +1,6 @@
 # Prospection automatique MathéoStudio : procédure de chaque envoi
 
-Exécutée par la tâche planifiée « Prospection : 2 mails par jour » (lundi au vendredi, vers 9 h 40, heure de Paris).
+Exécutée par la tâche planifiée « Prospection : 2 mails par jour » (lundi au vendredi, vers 8 h 30, heure de Paris).
 Source unique : `candidats.json`. Le tableau Excel et la page « Suivi prospect » de Stack en sont générés.
 
 ## Règles non négociables (Mathéo)

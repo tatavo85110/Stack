@@ -155,7 +155,7 @@ if (process.argv[2] === 'mail') {
   const p = sheet('Paramètres', [{ header: 'Réglage', key: 'k', width: 34 }, { header: 'Valeur', key: 'v', width: 70 }]);
   [
     ['Mails maximum par jour', '2'],
-    ['Jours et heure d\'envoi', 'Lundi au vendredi, vers 9 h 40 (heure de Paris)'],
+    ['Jours et heure d\'envoi', 'Lundi au vendredi, vers 8 h 30 (heure de Paris)'],
     ['Zone', 'Loire-Atlantique (44), priorité aux communes à moins de 30 km de Nantes'],
     ['Cible', 'Uniquement les entreprises SANS site internet à leur nom (sociétés : SARL, SAS…), siège en Loire-Atlantique'],
     ['Exclus d\'office', 'Entrepreneurs individuels / EI / micro-entreprises, associations, administrations, franchises et enseignes nationales, agences web et ESN'],
