@@ -14,7 +14,10 @@
   "brief": "Électricien (installation électrique tous locaux), siège à Saint-Herblain, 20-49 salariés, qualifié Qualifelec. Aucun site internet trouvé : présence limitée aux annuaires (Pages Jaunes avec deux adresses différentes, Qualifelec). Le domaine aes44.fr existe pour l'email mais ne mène à aucun site. Angle : création d'un site vitrine mobile pour être trouvé sur « électricien Saint-Herblain » et recevoir des demandes de devis.",
   "nom_court": "AES",
   "metier": "électricien",
-  "ville_courte": "Saint-Herblain"
+  "ville_courte": "Saint-Herblain",
+  "statut": "Envoyé",
+  "date_envoi": "2026-12-04",
+  "gmail_id": "1a2401d78cbf4afd"
  },
  {
   "type": "sans site",
@@ -31,7 +34,10 @@
   "brief": "SAS d'électricité générale à Orvault (ZAC de la Pentecôte), créée en 1997, 3-5 salariés, CA ~750 k€ (2021), qualifiée Qualifelec IRVE. Aucun site trouvé, email Gmail générique. Angle : site vitrine + page bornes de recharge pour capter les demandes locales.",
   "nom_court": "Teamelec",
   "metier": "électricien",
-  "ville_courte": "Orvault"
+  "ville_courte": "Orvault",
+  "statut": "Envoyé",
+  "date_envoi": "2026-12-04",
+  "gmail_id": "1a2401d7c2687a36"
  },
  {
   "type": "sans site",
@@ -49,7 +55,8 @@
   "nom_court": "Charles Elec",
   "metier": "électricien",
   "ville_courte": "Carquefou",
-  "objet": "Votre site « arrive bientôt » ?"
+  "objet": "Votre site « arrive bientôt » ?",
+  "statut": "Prêt"
  },
  {
   "type": "sans site",
@@ -66,7 +73,8 @@
   "brief": "SARL d'électricité (aussi nom commercial Vestia Protect), Saint-Herblain, créée en 2010, 3-5 salariés, RGE + Qualifelec LCPT. Activités : électricité générale, LED, bornes, alarme, domotique. Présence : page Facebook seulement. Angle : site vitrine qui présente toutes ces activités.",
   "nom_court": "Plenergie",
   "metier": "électricien",
-  "ville_courte": "Saint-Herblain"
+  "ville_courte": "Saint-Herblain",
+  "statut": "Prêt"
  },
  {
   "type": "sans site",
@@ -83,6 +91,7 @@
   "brief": "SARL d'électricité à Rezé, créée en 2019, 3-5 salariés, lauréate Initiative Nantes 2019, hébergée à Rezé Créatic, qualifiée Qualifelec IRVE. Aucun site trouvé. Adresse Gmail publiée par l'entreprise (contient des initiales : à valider).",
   "nom_court": "Watt'Solutions",
   "metier": "électricien",
-  "ville_courte": "Rezé"
+  "ville_courte": "Rezé",
+  "statut": "Prêt"
  }
 ]
