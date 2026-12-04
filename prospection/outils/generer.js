@@ -53,7 +53,7 @@ function rendreMail(c, a) {
 
 function versHtml(texte) {
   const blocs = texte.replace(/\n\[Signature Gmail[^\]]*\]\s*$/, '').trim().split(/\n{2,}/);
-  const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/(https:\/\/[^\s]+)/g, '<a href="$1">$1</a>');
+  const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/(https:\/\/[^\s]+)/g, u => `<a href="${u}">${u.includes('#resultats') ? 'mes projets' : u.replace(/^https:\/\//, '')}</a>`);
   return blocs.map(b => {
     if (b.split('\n').every(l => l.startsWith('- '))) return '<ul>' + b.split('\n').map(l => `<li>${esc(l.slice(2))}</li>`).join('') + '</ul>';
     if (b.startsWith('Pour info')) return `<p style="color:#666;font-size:12px">${esc(b)}</p>`;
