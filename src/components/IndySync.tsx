@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { BarChart3 } from "lucide-react";
+import { BarChart3, Copy } from "lucide-react";
 import { useStack } from "@/lib/store";
 import { Card } from "./ui";
 import { INDY_URL } from "@/lib/format";
@@ -72,6 +72,7 @@ export function bookmarklet(stackUrl: string) {
 export function IndySyncCard() {
   const syncedAt = useStack((s) => s.indySyncedAt);
   const ref = useRef<HTMLAnchorElement>(null);
+  const [copied, setCopied] = useState(false);
   useEffect(() => {
     // React refuses javascript: links in JSX, so the bookmarklet is set on the DOM directly.
     ref.current?.setAttribute("href", bookmarklet(`${location.origin}${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/`));
@@ -85,6 +86,14 @@ export function IndySyncCard() {
         <li>Glisse ce bouton dans ta barre de favoris : <a ref={ref} href="#" onClick={(e) => e.preventDefault()} className="ml-1 inline-flex items-center gap-1.5 rounded-lg bg-night px-3 py-1.5 text-xs font-semibold text-white"><BarChart3 size={13} /> CA → Stack</a></li>
         <li>Sur Indy, ouvre Pilotage (pour le CA) ou Facturation › Clients (pour les clients), puis clique sur ce favori. Stack s&apos;ouvre à jour.</li>
       </ol>
+      <div className="mt-3 rounded-xl bg-muted p-3 text-sm text-ink-2">
+        <p className="font-semibold text-ink">Sur ton téléphone (quand ton PC est éteint)</p>
+        <ol className="mt-1 list-decimal space-y-1 pl-5">
+          <li>Copie le code du favori : <button type="button" className="ml-1 inline-flex items-center gap-1 rounded-lg bg-night px-2.5 py-1 text-xs font-semibold text-white" onClick={() => { navigator.clipboard?.writeText(bookmarklet(`${location.origin}${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/`)); setCopied(true); }}><Copy size={12} /> {copied ? "Copié" : "Copier"}</button></li>
+          <li>Ajoute n&apos;importe quelle page en favori, puis modifie ce favori : nomme-le <b>castack</b> et colle le code à la place de l&apos;adresse.</li>
+          <li>Sur Indy (Pilotage, puis Clients), tape <b>castack</b> dans la barre d&apos;adresse et choisis le favori (sur iPhone, ouvre-le depuis tes favoris). Stack s&apos;ouvre à jour.</li>
+        </ol>
+      </div>
       <p className="mt-3 text-xs text-ink-2">{syncedAt ? `Dernière mise à jour : ${new Date(syncedAt).toLocaleString("fr-FR")}` : "Pas encore de mise à jour depuis Indy."}</p>
     </Card>
   );
