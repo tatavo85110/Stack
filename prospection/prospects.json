@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T07:57:03.849Z",
+ "updatedAt": "2026-12-07T07:58:11.769Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -97,6 +97,25 @@
    ],
    "brief": "SARL d'électricité à Rezé, créée en 2019, 3-5 salariés, lauréate Initiative Nantes 2019, hébergée à Rezé Créatic, qualifiée Qualifelec IRVE. Aucun site trouvé. Adresse Gmail publiée par l'entreprise (contient des initiales : à valider).",
    "subject": "Watt'Solutions sur Google ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "Domotic Eco",
+   "siren": "843663592",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Sainte-Luce-sur-Loire (44980)",
+   "headcount": "6 à 9 sal. (créée en oct. 2018)",
+   "site": "",
+   "domain": "",
+   "email": "domotic.eco@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée le 11/10/2018 à Sainte-Luce-sur-Loire, 6 à 9 salariés, qualifiée Qualifelec LCPT. Aucun site trouvé : seulement des fiches d'annuaires (Pages Jaunes, Mappy, 118712, meilleur-artisan). Adresse Gmail générique publiée sur Qualifelec.",
+   "subject": "Une question pour Domotic Eco",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
    "status": "Prêt"
   }

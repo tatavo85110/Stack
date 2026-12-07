@@ -97,5 +97,23 @@
   "metier": "électricien",
   "ville_courte": "Rezé",
   "statut": "Prêt"
+ },
+ {
+  "type": "sans site",
+  "nom_commercial": "Domotic Eco",
+  "siren": "843663592",
+  "activite": "Travaux d'installation électrique",
+  "activite_courte": "électriciens",
+  "ville": "Sainte-Luce-sur-Loire (44980)",
+  "effectif": "6 à 9 sal. (créée en oct. 2018)",
+  "email": "domotic.eco@gmail.com",
+  "source_email": "l'annuaire Qualifelec (data.qualifelec.fr)",
+  "presence": "les annuaires (Pages Jaunes, Mappy, 118712) et l'annuaire Qualifelec",
+  "positif_contenu": "Domotic Eco est installée à Sainte-Luce-sur-Loire depuis 2018, avec une équipe de plusieurs salariés et la qualification Qualifelec : de vrais gages de sérieux pour vos clients.",
+  "brief": "SARL créée le 11/10/2018 à Sainte-Luce-sur-Loire, 6 à 9 salariés, qualifiée Qualifelec LCPT. Aucun site trouvé : seulement des fiches d'annuaires (Pages Jaunes, Mappy, 118712, meilleur-artisan). Adresse Gmail générique publiée sur Qualifelec.",
+  "nom_court": "Domotic Eco",
+  "metier": "électricien",
+  "ville_courte": "Sainte-Luce-sur-Loire",
+  "statut": "Prêt"
  }
 ]
