@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T08:13:30.959Z",
+ "updatedAt": "2026-12-07T07:57:03.849Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -58,7 +58,8 @@
    "brief": "SAS créée le 17/11/2025 à Carquefou, président seul, qualifiée Qualifelec IRVE (probatoire). Le domaine charles-elec.fr existe mais n'affiche que la page d'attente LWS « site arrive bientôt ». Prospect très chaud : il a déjà prévu un site.",
    "subject": "Votre site « arrive bientôt » ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-07"
   },
   {
    "company": "Plenergie",
@@ -77,7 +78,8 @@
    "brief": "SARL d'électricité (aussi nom commercial Vestia Protect), Saint-Herblain, créée en 2010, 3-5 salariés, RGE + Qualifelec LCPT. Activités : électricité générale, LED, bornes, alarme, domotique. Présence : page Facebook seulement. Angle : site vitrine qui présente toutes ces activités.",
    "subject": "Électricien à Saint-Herblain : on vous trouve ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-07"
   },
   {
    "company": "Watt'Solutions",
