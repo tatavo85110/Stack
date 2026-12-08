@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T07:44:21.176Z",
+ "updatedAt": "2026-12-08T07:47:27.878Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -116,6 +116,26 @@
    ],
    "brief": "SARL créée le 11/10/2018 à Sainte-Luce-sur-Loire, 6 à 9 salariés, qualifiée Qualifelec LCPT. Aucun site trouvé : seulement des fiches d'annuaires (Pages Jaunes, Mappy, 118712, meilleur-artisan). Adresse Gmail générique publiée sur Qualifelec.",
    "subject": "Une question pour Domotic Eco",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-08"
+  },
+  {
+   "company": "Obert Ludovic SARL",
+   "siren": "501280887",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Nantes (44100)",
+   "headcount": "0 sal. (gérant)",
+   "site": "",
+   "domain": "",
+   "email": "obertelectricite@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL d'électricité générale à Nantes (19 rue Bernard Roy, 44100), créée en 2008, gérant Ludovic Obert, sans salarié, CA ~157 k€ (2022), qualifiée Qualifelec IRVE. Aucun site trouvé : Pages Jaunes, Mappy, Facebook, annuaires d'artisans. Adresse Gmail au nom de l'entreprise publiée sur Qualifelec.",
+   "subject": "Électricien à Nantes : on vous trouve ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
    "status": "Envoyé",
    "sentAt": "2026-12-08"
