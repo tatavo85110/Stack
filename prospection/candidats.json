@@ -92,11 +92,12 @@
   "source_email": "l'annuaire Qualifelec (data.qualifelec.fr)",
   "presence": "des annuaires d'entreprises et la page Initiative Nantes",
   "positif_contenu": "Watt'Solutions, lauréate d'Initiative Nantes, s'est fait une place à Rezé sur les installations électriques pour les professionnels et les bornes de recharge, avec la qualification Qualifelec.",
-  "brief": "SARL d'électricité à Rezé, créée en 2019, 3-5 salariés, lauréate Initiative Nantes 2019, hébergée à Rezé Créatic, qualifiée Qualifelec IRVE. Aucun site trouvé. Adresse Gmail publiée par l'entreprise (contient des initiales : à valider).",
+  "brief": "SARL d'électricité à Rezé, créée en 2019, 3-5 salariés, lauréate Initiative Nantes 2019, hébergée à Rezé Créatic, qualifiée Qualifelec IRVE. Aucun site trouvé. Adresse Gmail publiée par l'entreprise (contient des initiales : à valider). Écarté le 2026-12-08 : « fb. » = initiales du gérant (François Bailleul), adresse jugée nominative.",
   "nom_court": "Watt'Solutions",
   "metier": "électricien",
   "ville_courte": "Rezé",
-  "statut": "Prêt"
+  "statut": "Écarté",
+  "date_statut": "2026-12-08"
  },
  {
   "type": "sans site",
@@ -114,6 +115,8 @@
   "nom_court": "Domotic Eco",
   "metier": "électricien",
   "ville_courte": "Sainte-Luce-sur-Loire",
-  "statut": "Prêt"
+  "statut": "Envoyé",
+  "date_envoi": "2026-12-08",
+  "gmail_id": "1a2549c2daa01e0c"
  }
 ]

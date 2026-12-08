@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T07:58:11.769Z",
+ "updatedAt": "2026-12-08T07:44:21.176Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -95,10 +95,10 @@
    "issues": [
     "Aucun site internet à son nom"
    ],
-   "brief": "SARL d'électricité à Rezé, créée en 2019, 3-5 salariés, lauréate Initiative Nantes 2019, hébergée à Rezé Créatic, qualifiée Qualifelec IRVE. Aucun site trouvé. Adresse Gmail publiée par l'entreprise (contient des initiales : à valider).",
+   "brief": "SARL d'électricité à Rezé, créée en 2019, 3-5 salariés, lauréate Initiative Nantes 2019, hébergée à Rezé Créatic, qualifiée Qualifelec IRVE. Aucun site trouvé. Adresse Gmail publiée par l'entreprise (contient des initiales : à valider). Écarté le 2026-12-08 : « fb. » = initiales du gérant (François Bailleul), adresse jugée nominative.",
    "subject": "Watt'Solutions sur Google ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
-   "status": "Prêt"
+   "status": "Écarté"
   },
   {
    "company": "Domotic Eco",
@@ -117,7 +117,8 @@
    "brief": "SARL créée le 11/10/2018 à Sainte-Luce-sur-Loire, 6 à 9 salariés, qualifiée Qualifelec LCPT. Aucun site trouvé : seulement des fiches d'annuaires (Pages Jaunes, Mappy, 118712, meilleur-artisan). Adresse Gmail générique publiée sur Qualifelec.",
    "subject": "Une question pour Domotic Eco",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-08"
   }
  ]
 }
