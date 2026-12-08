@@ -138,5 +138,23 @@
   "statut": "Envoyé",
   "date_envoi": "2026-12-08",
   "gmail_id": "1a2549eefb07dece"
+ },
+ {
+  "type": "sans site",
+  "nom_commercial": "Chartier Marchais & Co",
+  "siren": "478888522",
+  "activite": "Travaux d'installation électrique",
+  "activite_courte": "électriciens",
+  "ville": "Basse-Goulaine (44115)",
+  "effectif": "10 à 19 sal.",
+  "email": "chartiermarchais@wanadoo.fr",
+  "source_email": "l'annuaire Qualifelec (data.qualifelec.fr)",
+  "presence": "les annuaires (Pages Jaunes, Mappy, 118712) et quelques sites d'artisans",
+  "positif_contenu": "Chartier Marchais & Co accompagne les clients de Basse-Goulaine et du sud-est nantais depuis 2004, avec une équipe de plus de dix personnes, le label RGE et la qualification Qualifelec pour les bornes de recharge : de vrais gages de sérieux.",
+  "brief": "SARL d'électricité générale (et chauffage/climatisation) à Basse-Goulaine, ZA Pôle Sud, créée en 2004, 10-19 salariés, label RGE, Qualifelec IRVE indices 1-2 (+ probatoire DC). Aucun site trouvé : Pages Jaunes, Mappy, 118712, Eldo, Artisans Artipôle. Adresse Wanadoo au nom de l'entreprise publiée sur Qualifelec.",
+  "nom_court": "Chartier Marchais",
+  "metier": "électricien",
+  "ville_courte": "Basse-Goulaine",
+  "statut": "Prêt"
  }
 ]

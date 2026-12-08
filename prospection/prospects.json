@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T07:47:27.878Z",
+ "updatedAt": "2026-12-08T07:48:20.522Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -139,6 +139,25 @@
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
    "status": "Envoyé",
    "sentAt": "2026-12-08"
+  },
+  {
+   "company": "Chartier Marchais & Co",
+   "siren": "478888522",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Basse-Goulaine (44115)",
+   "headcount": "10 à 19 sal.",
+   "site": "",
+   "domain": "",
+   "email": "chartiermarchais@wanadoo.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL d'électricité générale (et chauffage/climatisation) à Basse-Goulaine, ZA Pôle Sud, créée en 2004, 10-19 salariés, label RGE, Qualifelec IRVE indices 1-2 (+ probatoire DC). Aucun site trouvé : Pages Jaunes, Mappy, 118712, Eldo, Artisans Artipôle. Adresse Wanadoo au nom de l'entreprise publiée sur Qualifelec.",
+   "subject": "Chartier Marchais sur Google ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Prêt"
   }
  ]
 }
