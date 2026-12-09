@@ -155,6 +155,28 @@
   "nom_court": "Chartier Marchais",
   "metier": "électricien",
   "ville_courte": "Basse-Goulaine",
-  "statut": "Prêt"
+  "statut": "Envoyé",
+  "date_envoi": "2026-12-09",
+  "gmail_id": "1a259c35627a168f"
+ },
+ {
+  "type": "sans site",
+  "nom_commercial": "Brétélec",
+  "siren": "339923237",
+  "activite": "Travaux d'installation électrique",
+  "activite_courte": "électriciens",
+  "ville": "Treillières (44119)",
+  "effectif": "6 à 9 sal.",
+  "email": "bretelec@wanadoo.fr",
+  "source_email": "l'annuaire Qualifelec (data.qualifelec.fr)",
+  "presence": "les annuaires (Pages Jaunes, 118712, Kompass, Meilleur-Artisan)",
+  "positif_contenu": "Brétélec est installée à Treillières depuis 1987, avec une équipe de six à neuf personnes, le label RGE et la qualification Qualifelec : une maison solide et reconnue dans le nord de l'agglomération nantaise.",
+  "brief": "SARL familiale d'électricité générale à Treillières (PA de Ragon, rue Lavoisier), créée en 1987, 6-9 salariés, CA 2024 ≈ 2,2 M€, RGE, Qualifelec LCPT classe 2 + IRVE probatoire. Aucun site trouvé : Pages Jaunes, 118712, Kompass, Meilleur-Artisan seulement. Adresse Wanadoo au nom de l'entreprise publiée sur Qualifelec.",
+  "nom_court": "Brétélec",
+  "metier": "électricien",
+  "ville_courte": "Treillières",
+  "statut": "Envoyé",
+  "date_envoi": "2026-12-09",
+  "gmail_id": "1a259c3987ffd005"
  }
 ]

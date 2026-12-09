@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T07:48:20.522Z",
+ "updatedAt": "2026-12-09T07:45:24.383Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -157,7 +157,28 @@
    "brief": "SARL d'électricité générale (et chauffage/climatisation) à Basse-Goulaine, ZA Pôle Sud, créée en 2004, 10-19 salariés, label RGE, Qualifelec IRVE indices 1-2 (+ probatoire DC). Aucun site trouvé : Pages Jaunes, Mappy, 118712, Eldo, Artisans Artipôle. Adresse Wanadoo au nom de l'entreprise publiée sur Qualifelec.",
    "subject": "Chartier Marchais sur Google ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-09"
+  },
+  {
+   "company": "Brétélec",
+   "siren": "339923237",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Treillières (44119)",
+   "headcount": "6 à 9 sal.",
+   "site": "",
+   "domain": "",
+   "email": "bretelec@wanadoo.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL familiale d'électricité générale à Treillières (PA de Ragon, rue Lavoisier), créée en 1987, 6-9 salariés, CA 2024 ≈ 2,2 M€, RGE, Qualifelec LCPT classe 2 + IRVE probatoire. Aucun site trouvé : Pages Jaunes, 118712, Kompass, Meilleur-Artisan seulement. Adresse Wanadoo au nom de l'entreprise publiée sur Qualifelec.",
+   "subject": "Une question pour Brétélec",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-09"
   }
  ]
 }
