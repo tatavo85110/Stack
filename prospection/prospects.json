@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T07:45:24.383Z",
+ "updatedAt": "2026-12-10T07:45:09.596Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -179,6 +179,65 @@
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
    "status": "Envoyé",
    "sentAt": "2026-12-09"
+  },
+  {
+   "company": "Ferre Électricité Générale",
+   "siren": "509320032",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Bouaye (44830)",
+   "headcount": "3 à 5 sal.",
+   "site": "",
+   "domain": "",
+   "email": "sarlferre@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL d'électricité générale à Bouaye (avenue du Bois), créée en 2008, 3-5 salariés, CA 2025 ≈ 944 k€, RGE, Qualifelec IRVE. Aucun site trouvé : Pappers, Trustup (4,9/5, 35 avis), Maison.fr. Adresse Gmail au nom de la SARL publiée sur Qualifelec.",
+   "subject": "Électricien à Bouaye : on vous trouve ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-10"
+  },
+  {
+   "company": "SCS (Securi.com Systems)",
+   "siren": "479046013",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Bouaye (44830)",
+   "headcount": "6 à 9 sal.",
+   "site": "",
+   "domain": "",
+   "email": "scs44@orange.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL Securi.com Systems à Bouaye (ZA des Coteaux de Grandlieu), créée en 2004, 6-9 salariés, Qualifelec MGTI classe 2 + IRVE indices 2 et 3. Aucun site trouvé : Pages Jaunes, Mappy, LinkedIn (5 abonnés). Adresse Orange au nom de l'entreprise publiée sur Qualifelec.",
+   "subject": "SCS sur Google ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-10"
+  },
+  {
+   "company": "Wol.T Électricité Générale",
+   "siren": "101205771",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Bouaye (44830)",
+   "headcount": "0 sal. (créée en 2026)",
+   "site": "",
+   "domain": "",
+   "email": "sarlwol.t@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en février 2026 à Bouaye (rue Madeleine Joret), sans salarié, Qualifelec IRVE probatoire. Aucun site : seulement les annuaires légaux. Adresse Gmail au nom de la SARL publiée sur Qualifelec. Jeune société : bon moment pour un premier site.",
+   "subject": "Une question pour Wol.T Électricité",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Prêt"
   }
  ]
 }
