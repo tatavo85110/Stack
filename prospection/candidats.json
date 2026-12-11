@@ -226,7 +226,7 @@
     "activite_courte": "électriciens",
     "metier": "électricien",
     "source_email": "l'annuaire Qualifelec (data.qualifelec.fr)",
-    "statut": "Prêt",
+    "statut": "Envoyé",
     "nom_commercial": "Wol.T Électricité Générale",
     "nom_court": "Wol.T Électricité",
     "siren": "101205771",
@@ -236,6 +236,29 @@
     "email": "sarlwol.t@gmail.com",
     "presence": "les annuaires d'entreprises (Pages Jaunes, Kompass, Societe.com)",
     "positif_contenu": "Wol.T Électricité Générale a été créée cette année à Bouaye et affiche déjà la qualification Qualifelec pour les bornes de recharge : un bon départ pour une jeune société.",
-    "brief": "SARL créée en février 2026 à Bouaye (rue Madeleine Joret), sans salarié, Qualifelec IRVE probatoire. Aucun site : seulement les annuaires légaux. Adresse Gmail au nom de la SARL publiée sur Qualifelec. Jeune société : bon moment pour un premier site."
+    "brief": "SARL créée en février 2026 à Bouaye (rue Madeleine Joret), sans salarié, Qualifelec IRVE probatoire. Aucun site : seulement les annuaires légaux. Adresse Gmail au nom de la SARL publiée sur Qualifelec. Jeune société : bon moment pour un premier site.",
+    "date_envoi": "2026-12-11",
+    "gmail_id": "1a2641025386d062"
+  },
+  {
+    "type": "sans site",
+    "activite": "Travaux d'installation électrique",
+    "activite_courte": "électriciens",
+    "metier": "électricien",
+    "source_email": "l'annuaire Qualifelec (data.qualifelec.fr)",
+    "statut": "Envoyé",
+    "nom_commercial": "Atlantique Elec Energies",
+    "nom_court": "Atlantique Elec Energies",
+    "siren": "928992338",
+    "ville": "Carquefou (44470)",
+    "ville_courte": "Carquefou",
+    "effectif": "0 sal. (créée en 2024)",
+    "email": "contact@atlantique-elec-energies.fr",
+    "presence": "les annuaires (Pages Jaunes, Societe.com) et un article de Nantes Maville (votre domaine atlantique-elec-energies.fr affiche encore la page « site en construction »)",
+    "positif_contenu": "Atlantique Elec Energies, installée à Carquefou depuis 2024, est déjà qualifiée Qualifelec pour les bornes de recharge, y compris au-delà de 36 kVA, et Nantes Maville l'a présentée comme un spécialiste des solutions électriques sur mesure : de bons atouts pour une jeune société.",
+    "brief": "SARL créée en mai 2024 à Carquefou (rue de la Tamise), gérant Franck Le Saulnier, sans salarié, Qualifelec IRVE probatoire indices 1 et 2. Le domaine atlantique-elec-energies.fr n'affiche qu'une page WordPress « en construction ». Article nantes.maville.com sur l'entreprise. Prospect chaud : il a déjà prévu un site.",
+    "objet": "Votre site « arrive bientôt » ?",
+    "date_envoi": "2026-12-11",
+    "gmail_id": "1a264105da4c144d"
   }
 ]
