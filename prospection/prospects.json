@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T07:45:33.328Z",
+ "updatedAt": "2026-12-14T07:37:09.739Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -259,6 +259,46 @@
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
    "status": "Envoyé",
    "sentAt": "2026-12-11"
+  },
+  {
+   "company": "Ouest Technologies Multiservices (OTM)",
+   "siren": "913567533",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Saint-Étienne-de-Montluc (44360)",
+   "headcount": "3 à 5 sal. (créée en 2022)",
+   "site": "",
+   "domain": "",
+   "email": "contact.otm.pdl@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en mai 2022 (gérant Kamel Oullami), 3 à 5 salariés, Qualifelec IRVE classe 2 indices 1 et 2. Électricité, IRVE et télécoms sur le 44 et le 85. Aucun site : seulement annuaires, LinkedIn et une fiche Obat (1 avis 5/5). Adresse Gmail générique au nom de la société publiée sur Qualifelec.",
+   "subject": "Électricien à Saint-Étienne-de-Montluc : on vous trouve ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-14"
+  },
+  {
+   "company": "GB Électricité",
+   "siren": "829336825",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Machecoul-Saint-Même (44270)",
+   "headcount": "1 à 2 sal. (créée en 2017)",
+   "site": "",
+   "domain": "gbelectricite.com",
+   "email": "contact@gbelectricite.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en mai 2017 (gérant Grégory Belin), 1 à 2 salariés, siège ZA des Ajoncs depuis 2023, Qualifelec IRVE probatoire. Le domaine gbelectricite.com n'affiche que la page OVH « Site en construction ». Présent seulement sur annuaires et Facebook. Prospect chaud : le domaine est déjà réservé.",
+   "subject": "Votre site « arrive bientôt » ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-14"
   }
  ]
 }
