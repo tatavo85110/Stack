@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T07:37:09.739Z",
+ "updatedAt": "2026-12-16T07:35:59.678Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -299,6 +299,46 @@
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
    "status": "Envoyé",
    "sentAt": "2026-12-14"
+  },
+  {
+   "company": "Logelec",
+   "siren": "441230638",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Châteaubriant (44110)",
+   "headcount": "6 à 9 sal. (créée en 2002)",
+   "site": "",
+   "domain": "logelec-pc.fr",
+   "email": "contact@logelec-pc.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SAS créée en 2002 (président Christophe Perrin), 6 à 9 salariés, Qualifelec LCPT, CFLCPT, SPV (RGE, indices 1 et 2) et IRVE. Le domaine logelec-pc.fr n’affiche que la page OVH « Site en construction ». Présente seulement sur annuaires. Prospect chaud : le domaine est déjà réservé.",
+   "subject": "Votre site « arrive bientôt » ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-16"
+  },
+  {
+   "company": "SARL Joël Lanoé",
+   "siren": "440788032",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Châteaubriant (44110)",
+   "headcount": "3 à 5 sal. (créée en 2002)",
+   "site": "",
+   "domain": "",
+   "email": "sarl.joel.lanoe@orange.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 2002, gérée par Manuel et Vincent Lanoé (succession de Joël Lanoé), 3 à 5 salariés, Qualifelec LCPT et IRVE. Aucun site : seulement annuaires (Pages Jaunes, 118712, TrustUp, Kompass). Adresse Orange au nom de la société publiée sur Qualifelec.",
+   "subject": "SARL Joël Lanoé sur Google ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-16"
   }
  ]
 }
