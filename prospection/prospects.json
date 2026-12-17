@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T07:35:59.678Z",
+ "updatedAt": "2026-12-17T07:37:57.489Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -339,6 +339,46 @@
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
    "status": "Envoyé",
    "sentAt": "2026-12-16"
+  },
+  {
+   "company": "G'M Elec",
+   "siren": "813658507",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Saint-Mars-du-Désert (44850)",
+   "headcount": "1 à 2 sal. (créée en 2015)",
+   "site": "",
+   "domain": "",
+   "email": "gmelec44@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 2015 (gérant Philippe Lesoeur), 1 à 2 salariés, Qualifelec IRVE (probatoire). Aucun site ni page dédiée trouvée : seulement Pages Jaunes (1 avis très positif), Societe.com, Kompass. Adresse Gmail au nom de la société publiée sur Qualifelec.",
+   "subject": "Une question pour G'M Elec",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-17"
+  },
+  {
+   "company": "M.Elec",
+   "siren": "101975126",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Geneston (44140)",
+   "headcount": "0 sal. (créée en 2026)",
+   "site": "",
+   "domain": "",
+   "email": "m.electricite44@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en mars 2026 (gérant Maxime Lucas), sans salarié, Qualifelec IRVE (probatoire). Pas de site : page Facebook (46 abonnés) et annuaires. Attention, m-elec.eu est une autre entreprise (Montréal). Adresse Gmail au nom de la société publiée sur Qualifelec. Prospect idéal : création récente, tout est à construire.",
+   "subject": "Une question pour M.Elec",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-17"
   }
  ]
 }
