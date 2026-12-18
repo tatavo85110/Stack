@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T07:37:57.489Z",
+ "updatedAt": "2026-12-18T07:38:23.588Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -377,8 +377,86 @@
    "brief": "SARL créée en mars 2026 (gérant Maxime Lucas), sans salarié, Qualifelec IRVE (probatoire). Pas de site : page Facebook (46 abonnés) et annuaires. Attention, m-elec.eu est une autre entreprise (Montréal). Adresse Gmail au nom de la société publiée sur Qualifelec. Prospect idéal : création récente, tout est à construire.",
    "subject": "Une question pour M.Elec",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
-   "status": "Envoyé",
+   "status": "Désinscrit",
    "sentAt": "2026-12-17"
+  },
+  {
+   "company": "BTI Elec",
+   "siren": "850666405",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Vieillevigne (44116)",
+   "headcount": "0 sal. (créée en 2019)",
+   "site": "",
+   "domain": "btielec.fr",
+   "email": "contact@btielec.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en mai 2019 (gérant Thomas Bichon), sans salarié déclaré, Qualifelec LCPT et IRVE probatoire. Le domaine btielec.fr n’affiche que la page OVH « Site en construction ». Fiche Google sans site ni avis, sinon seulement des annuaires. Prospect chaud : le domaine est déjà réservé.",
+   "subject": "Votre site « arrive bientôt » ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-18"
+  },
+  {
+   "company": "Kerrouault Elec",
+   "siren": "842984494",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Donges (44480)",
+   "headcount": "6 à 9 sal. (créée en 2018)",
+   "site": "",
+   "domain": "",
+   "email": "kerrouaultelec@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "Écarté : a un site (kerrouault-elec.fr)",
+   "subject": "Électricien à Donges : on vous trouve ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Écarté"
+  },
+  {
+   "company": "Plur'Elec",
+   "siren": "909735003",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Nozay (44170)",
+   "headcount": "0 sal. (créée en 2022)",
+   "site": "",
+   "domain": "",
+   "email": "plurelec.contact@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "Écarté : a un site Wix (plurelec.fr)",
+   "subject": "Plur'Elec sur Google ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Écarté"
+  },
+  {
+   "company": "C2F Énergie",
+   "siren": "800443848",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Montbert (44140)",
+   "headcount": "non employeur (créée en 2014)",
+   "site": "",
+   "domain": "",
+   "email": "c2f.energie@orange.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en mars 2014 (gérant Tony Le Meur), siège Parc d’activités de la Bayonne depuis 2023, non employeur. Aucun site : c2fenergie.fr n’existe pas, fiche Google sans site (3 avis, 2,3/5 : un site avec des réalisations aiderait). Adresse Orange au nom de la société publiée sur Qualifelec.",
+   "subject": "Une question pour C2F Énergie",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-18"
   }
  ]
 }
