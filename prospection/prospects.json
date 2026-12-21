@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T07:38:23.588Z",
+ "updatedAt": "2026-12-21T07:37:58.626Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -452,11 +452,51 @@
    "issues": [
     "Aucun site internet à son nom"
    ],
-   "brief": "SARL créée en mars 2014 (gérant Tony Le Meur), siège Parc d’activités de la Bayonne depuis 2023, non employeur. Aucun site : c2fenergie.fr n’existe pas, fiche Google sans site (3 avis, 2,3/5 : un site avec des réalisations aiderait). Adresse Orange au nom de la société publiée sur Qualifelec.",
+   "brief": "SARL créée en mars 2014 (gérant Tony Le Meur), siège Parc d’activités de la Bayonne depuis 2023, non employeur. Aucun site : c2fenergie.fr n’existe pas, fiche Google sans site (3 avis, 2,3/5 : un site avec des réalisations aiderait). Adresse Orange au nom de la société publiée sur Qualifelec. Réponse auto du 18/12 : adresse changée pour c2f.energie@outlook.com ; Mathéo a lui-même transféré le mail à cette adresse le 18/12 (ne pas relancer).",
    "subject": "Une question pour C2F Énergie",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
    "status": "Envoyé",
    "sentAt": "2026-12-18"
+  },
+  {
+   "company": "Électricité Blanchard Pineau",
+   "siren": "393484852",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Gorges (44190)",
+   "headcount": "10 à 19 sal. (créée en 1994)",
+   "site": "",
+   "domain": "blanchard-pineau.fr",
+   "email": "secretariat@blanchard-pineau.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 1994 (gérants Antoine Blanchard et Cédric Bondu), 10 à 19 salariés, RGE, Qualifelec IRVE. Le domaine blanchard-pineau.fr n’affiche que la page OVH « Site en construction ». Fiche Google « Blanchard Pineau SARL » sans site (17 avis, 4,5/5). Adresse secretariat@ (générique) publiée sur Qualifelec. Prospect chaud : vraie PME, domaine déjà réservé.",
+   "subject": "Votre site « arrive bientôt » ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-21"
+  },
+  {
+   "company": "JN Elec",
+   "siren": "931052484",
+   "kind": "sans site",
+   "activity": "Travaux d'installation électrique",
+   "city": "Corcoué-sur-Logne (44650)",
+   "headcount": "0 sal. (créée en 2024)",
+   "site": "",
+   "domain": "jnelec.fr",
+   "email": "contact@jnelec.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en juillet 2024 (gérant Jérémy Averty), sans salarié déclaré, RGE, Qualifelec LCPT et IRVE probatoires. jnelec.fr = page « Prochainement disponible » (noindex). Fiche Google sans site (41 avis, 4,9/5), Facebook et Instagram @jnelec44 actifs. Adresse contact@ publiée sur Qualifelec.",
+   "subject": "JN Elec sur Google ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
+   "status": "Envoyé",
+   "sentAt": "2026-12-21"
   }
  ]
 }
