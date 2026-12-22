@@ -1,13 +1,33 @@
 // Prospection MathéoStudio : une seule source (../candidats.json) pour le tableau Excel et la page « Suivi prospect » de Stack.
 // node generer.js            → écrit ../matheostudio_prospection-suivi.xlsx, ../prospects.json et ../mails-apercu.txt
-// node generer.js mail SIREN → affiche en JSON le mail à envoyer à cette entreprise {to, subject, text, html}
+// node generer.js mail SIREN → réserve l'entreprise puis affiche en JSON le mail à lui envoyer {to, subject, text, html} (une seule fois par entreprise)
+// node generer.js envoye SIREN GMAIL_ID → confirme l'envoi
+// node generer.js stop SIREN → efface l'entreprise des prospects et l'ajoute à ../exclusions.json
+// node generer.js verifier SIREN [EMAIL] → dit si on peut ajouter cette entreprise (code de sortie 1 si non)
 const fs = require('fs');
+const crypto = require('crypto');
 const path = require('path');
 const ExcelJS = require('exceljs');
 const ROOT = path.join(__dirname, '..');
 const candFile = path.join(ROOT, 'candidats.json');
 const out = path.join(ROOT, 'matheostudio_prospection-suivi.xlsx');
 const cands = JSON.parse(fs.readFileSync(candFile, 'utf8'));
+const exclFile = path.join(ROOT, 'exclusions.json');
+const exclus = JSON.parse(fs.readFileSync(exclFile, 'utf8'));
+const MAX_PAR_JOUR = 2;
+const WEBMAIL = /^(gmail|hotmail|outlook|live|yahoo|orange|wanadoo|free|sfr|laposte|icloud|bbox|neuf)\./i;
+
+// Le dépôt est public : la liste d'exclusion ne contient que des empreintes, ni nom ni adresse en clair.
+// Même calcul que src/lib/exclusions.ts.
+const norm = t => (t || '').trim().toLowerCase();
+const empreinte = (genre, valeur) => crypto.createHash('sha256').update(`${genre}:${norm(valeur)}`).digest('hex');
+const emailsDe = c => [c.email, ...(c.autres_emails || [])].filter(Boolean).map(norm);
+const domaine = e => { const d = norm(e).split('@')[1] || ''; return WEBMAIL.test(d) ? '' : d; };
+const estExclu = (siren, emails) => exclus.some(x => (siren && x.siren === empreinte('siren', siren)) || emails.some(e => (x.emails || []).includes(empreinte('email', e))));
+const aujourdhui = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' });
+const enregistrer = () => fs.writeFileSync(candFile, JSON.stringify(cands, null, 1) + '\n');
+const refuser = motif => { console.error('REFUSÉ : ' + motif); process.exit(1); };
+const memeEntreprise = (c, siren, emails) => c.siren === siren || emailsDe(c).some(e => emails.includes(e) || (domaine(e) && emails.some(f => domaine(f) === domaine(e))));
 const tpl = fs.readFileSync(path.join(__dirname, 'gabarit-mail.txt'), 'utf8');
 const tplSansSite = fs.readFileSync(__dirname + '/gabarit-mail-sans-site.txt', 'utf8');
 const SCORE_MIN = 50, SCORE_MAX = 70; // fourchette de score global retenue (bornes incluses)
@@ -60,10 +80,48 @@ function versHtml(texte) {
     return `<p>${esc(b).replace(/\n/g, '<br>')}</p>`;
   }).join('');
 }
-if (process.argv[2] === 'mail') {
-  const c = cands.find(x => x.siren === process.argv[3]);
-  if (!c) { console.error('SIREN inconnu'); process.exit(1); }
+const [commande, siren, valeur] = process.argv.slice(2);
+if (commande) {
+  if (!['mail', 'envoye', 'stop', 'verifier'].includes(commande)) refuser('commande inconnue');
+  if (!/^\d{9}$/.test(siren || '')) refuser('SIREN attendu (9 chiffres)');
+  if (commande === 'verifier') {
+    const emails = valeur ? [norm(valeur)] : [];
+    if (estExclu(siren, emails)) refuser('cette entreprise a demandé à ne plus être contactée');
+    const deja = cands.find(c => memeEntreprise(c, siren, emails));
+    if (deja) refuser(`déjà dans candidats.json (${deja.nom_commercial}, ${deja.statut || 'Prêt'})`);
+    console.log('ok : entreprise inconnue, on peut l\'ajouter');
+    process.exit(0);
+  }
+  const c = cands.find(x => x.siren === siren);
+  if (!c) refuser('SIREN inconnu');
+  if (commande === 'stop') {
+    exclus.push({ siren: empreinte('siren', siren), emails: emailsDe(c).map(e => empreinte('email', e)), date: aujourdhui() });
+    fs.writeFileSync(exclFile, JSON.stringify(exclus, null, 1) + '\n');
+    cands.splice(cands.indexOf(c), 1);
+    enregistrer();
+    console.log('ok : effacée des prospects et exclue. Lancer maintenant « node generer.js ».');
+    process.exit(0);
+  }
+  if (commande === 'envoye') {
+    if (c.statut !== 'Réservé') refuser(`statut « ${c.statut || 'Prêt'} », aucun envoi en cours`);
+    if (!valeur) refuser('identifiant Gmail attendu');
+    Object.assign(c, { statut: 'Envoyé', gmail_id: valeur });
+    enregistrer();
+    console.log('ok : envoi confirmé');
+    process.exit(0);
+  }
+  // mail : la réservation est écrite AVANT d'afficher le mail, donc une deuxième demande est toujours refusée.
+  const emails = emailsDe(c);
+  if (c.statut && c.statut !== 'Prêt') refuser(`statut « ${c.statut} », cette entreprise a déjà été traitée`);
+  if (c.date_envoi || c.gmail_id) refuser('un envoi est déjà noté pour cette entreprise');
+  if (!emails.length) refuser('aucune adresse');
+  if (estExclu(siren, emails)) refuser('cette entreprise a demandé à ne plus être contactée');
+  const double = cands.find(x => x !== c && x.date_envoi && memeEntreprise(x, siren, emails));
+  if (double) refuser(`même adresse ou même domaine que ${double.nom_commercial}, déjà contactée`);
+  if (cands.filter(x => x.date_envoi === aujourdhui()).length >= MAX_PAR_JOUR) refuser(`déjà ${MAX_PAR_JOUR} mails aujourd'hui`);
   const corps = rendreMail(c, { scores: {}, defauts: [], atouts: [] });
+  Object.assign(c, { statut: 'Réservé', date_envoi: aujourdhui() });
+  enregistrer();
   const [premiere, ...reste] = corps.split('\n');
   const text = reste.join('\n').replace(/\n\[Signature Gmail[^\]]*\]\s*$/, '').trim();
   console.log(JSON.stringify({ to: c.email, subject: premiere.replace(/^Objet : /, ''), text, html: versHtml(text) }, null, 1));
@@ -107,8 +165,10 @@ if (process.argv[2] === 'mail') {
   ]);
   let n = 0;
   const stack = [];
-  const WEBMAIL = /^(gmail|hotmail|outlook|live|yahoo|orange|wanadoo|free|sfr|laposte|icloud|bbox|neuf)\./i;
   cands.forEach(c => {
+    if (c.statut === 'Désinscrit') throw new Error(`${c.nom_commercial} : lancer « node generer.js stop ${c.siren} » au lieu du statut Désinscrit`);
+    // Envoi ni confirmé ni infirmé : montré comme « Écarté » en attendant, jamais comme « Prêt ».
+    if (c.statut === 'Réservé') c = { ...c, statut: 'Écarté', date_envoi: undefined };
     const a = c.type === 'sans site'
       ? { url: null, scores: {}, defauts: [], atouts: [], emails: { generiques: [c.email] }, date_audit: new Date().toISOString().slice(0, 10) }
       : JSON.parse(fs.readFileSync(c.audit, 'utf8'));
@@ -143,14 +203,15 @@ if (process.argv[2] === 'mail') {
       status: c.statut || 'Prêt', ...(c.date_envoi ? { sentAt: c.date_envoi } : {}),
     });
   });
-  env.getColumn('statut').eachCell((cell, row) => { if (row > 1) cell.dataValidation = { type: 'list', allowBlank: false, formulae: ['"À auditer,Prêt — attend validation,Envoyé,Réponse positive,Réponse négative,Désinscrit (STOP),Adresse invalide,Écarté"'] }; });
+  env.getColumn('statut').eachCell((cell, row) => { if (row > 1) cell.dataValidation = { type: 'list', allowBlank: false, formulae: ['"À auditer,Prêt — attend validation,Envoyé,Réponse positive,Réponse négative,Adresse invalide,Écarté"'] }; });
   env.autoFilter = 'A1:U1';
 
   const ex = sheet('Exclusions', [
-    { header: 'Domaine', key: 'd', width: 28 }, { header: 'Adresse email', key: 'e', width: 30 },
+    { header: 'Entreprise', key: 'd', width: 28 }, { header: 'Adresse email', key: 'e', width: 30 },
     { header: 'Date', key: 'dt', width: 12 }, { header: 'Motif', key: 'm', width: 40 },
   ]);
-  cands.filter(c => ['Désinscrit', 'Adresse invalide'].includes(c.statut)).forEach(c => ex.addRow({ d: c.nom_commercial, e: c.email, dt: c.date_statut || '', m: c.statut === 'Désinscrit' ? 'A répondu STOP : ne plus jamais contacter' : 'Adresse invalide (mail revenu)' }));
+  exclus.forEach(x => ex.addRow({ d: '(effacée)', e: '(effacée)', dt: x.date, m: 'A répondu STOP : ne plus jamais contacter' }));
+  cands.filter(c => c.statut === 'Adresse invalide').forEach(c => ex.addRow({ d: c.nom_commercial, e: c.email, dt: c.date_statut || '', m: 'Adresse invalide (mail revenu)' }));
 
   const p = sheet('Paramètres', [{ header: 'Réglage', key: 'k', width: 34 }, { header: 'Valeur', key: 'v', width: 70 }]);
   [
@@ -169,6 +230,6 @@ if (process.argv[2] === 'mail') {
 
   await wb.xlsx.writeFile(out);
   fs.writeFileSync(path.join(ROOT, 'mails-apercu.txt'), mails.join('\n'));
-  fs.writeFileSync(path.join(ROOT, 'prospects.json'), JSON.stringify({ updatedAt: new Date().toISOString(), prospects: stack }, null, 1));
+  fs.writeFileSync(path.join(ROOT, 'prospects.json'), JSON.stringify({ updatedAt: new Date().toISOString(), excluded: exclus.flatMap(x => [x.siren, ...x.emails]), prospects: stack }, null, 1));
   console.log('ok', out);
 })();

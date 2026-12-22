@@ -369,29 +369,6 @@
   "activite_courte": "électriciens",
   "metier": "électricien",
   "source_email": "l'annuaire Qualifelec (data.qualifelec.fr)",
-  "statut": "Désinscrit",
-  "nom_commercial": "M.Elec",
-  "nom_court": "M.Elec",
-  "siren": "101975126",
-  "ville": "Geneston (44140)",
-  "ville_courte": "Geneston",
-  "effectif": "0 sal. (créée en 2026)",
-  "email": "m.electricite44@gmail.com",
-  "presence": "votre page Facebook et les annuaires (Pages Jaunes, Infobel)",
-  "positif_contenu": "M.Elec, toute jeune société de Geneston, couvre déjà l’électricité générale en neuf, en rénovation et en dépannage, et elle est qualifiée Qualifelec pour les bornes de recharge : un bon socle pour se faire connaître dans le sud de Nantes.",
-  "brief": "SARL créée en mars 2026 (gérant Maxime Lucas), sans salarié, Qualifelec IRVE (probatoire). Pas de site : page Facebook (46 abonnés) et annuaires. Attention, m-elec.eu est une autre entreprise (Montréal). Adresse Gmail au nom de la société publiée sur Qualifelec. Prospect idéal : création récente, tout est à construire.",
-  "variante": 1,
-  "date_envoi": "2026-12-17",
-  "gmail_id": "1a282ef901b01d64",
-  "date_statut": "2026-12-18",
-  "reponse": "STOP reçu le 2026-12-17"
- },
- {
-  "type": "sans site",
-  "activite": "Travaux d'installation électrique",
-  "activite_courte": "électriciens",
-  "metier": "électricien",
-  "source_email": "l'annuaire Qualifelec (data.qualifelec.fr)",
   "statut": "Envoyé",
   "nom_commercial": "BTI Elec",
   "nom_court": "BTI Elec",
@@ -463,7 +440,10 @@
   "positif_contenu": "C2F Énergie, société d’électricité créée en 2014 et installée depuis 2023 au parc d’activités de la Bayonne à Montbert, figure dans l’annuaire Qualifelec : une base solide et bien placée, à vingt minutes du sud de Nantes.",
   "brief": "SARL créée en mars 2014 (gérant Tony Le Meur), siège Parc d’activités de la Bayonne depuis 2023, non employeur. Aucun site : c2fenergie.fr n’existe pas, fiche Google sans site (3 avis, 2,3/5 : un site avec des réalisations aiderait). Adresse Orange au nom de la société publiée sur Qualifelec. Réponse auto du 18/12 : adresse changée pour c2f.energie@outlook.com ; Mathéo a lui-même transféré le mail à cette adresse le 18/12 (ne pas relancer).",
   "date_envoi": "2026-12-18",
-  "gmail_id": "1a288163f8a9214e"
+  "gmail_id": "1a288163f8a9214e",
+  "autres_emails": [
+   "c2f.energie@outlook.com"
+  ]
  },
  {
   "type": "sans site",
