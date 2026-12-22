@@ -16,7 +16,9 @@ type View = "tous" | "aenvoyer" | "envoyes" | "reponses";
 
 export default function SuiviProspect() {
   const hydrated = useHydrated();
-  const { prospects, updateProspect, removeProspect, prospectToClient } = useStack();
+  const { prospects: all, updateProspect, removeProspect, prospectToClient } = useStack();
+  // A company marked « Désinscrit » by hand stays stored, so the feed cannot bring it back, but is no longer shown.
+  const prospects = useMemo(() => all.filter((p) => p.status !== "Désinscrit"), [all]);
   const [view, setView] = useState<View>("tous");
   const [q, setQ] = useState("");
   const [open, setOpen] = useState<Prospect | null>(null);
@@ -55,7 +57,7 @@ export default function SuiviProspect() {
         <Kpi tone="night" label="Mails envoyés" value={sent.length} hint={`${thisWeek} ces 7 derniers jours`} />
         <Kpi label="Prêts à envoyer" value={prospects.filter((p) => p.status === "Prêt").length} />
         <Kpi tone="ice" label="Taux de réponse" value={`${num(sent.length ? (answers.length / sent.length) * 100 : 0)} %`} hint={`${answers.length} réponse${answers.length > 1 ? "s" : ""}`} />
-        <Kpi tone="plain" label="Réponses positives" value={positive.length} hint={`${prospects.filter((p) => p.status === "Désinscrit").length} désinscrit(s)`} />
+        <Kpi tone="plain" label="Réponses positives" value={positive.length} />
       </div>
 
       <Card className="overflow-hidden p-0">

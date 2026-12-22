@@ -1,5 +1,9 @@
 {
- "updatedAt": "2026-12-21T07:37:58.626Z",
+ "updatedAt": "2026-12-22T15:26:54.423Z",
+ "excluded": [
+  "6e40a3a94288c8438fd5bad71f0ba5ad9594d2790c472b577f624ece40a634d3",
+  "c5345305dcd2691438de4ec8894ce8e1d449edf1d41dbae6baac7979d4816a70"
+ ],
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -358,26 +362,6 @@
    "subject": "Une question pour G'M Elec",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
    "status": "Envoyé",
-   "sentAt": "2026-12-17"
-  },
-  {
-   "company": "M.Elec",
-   "siren": "101975126",
-   "kind": "sans site",
-   "activity": "Travaux d'installation électrique",
-   "city": "Geneston (44140)",
-   "headcount": "0 sal. (créée en 2026)",
-   "site": "",
-   "domain": "",
-   "email": "m.electricite44@gmail.com",
-   "scores": {},
-   "issues": [
-    "Aucun site internet à son nom"
-   ],
-   "brief": "SARL créée en mars 2026 (gérant Maxime Lucas), sans salarié, Qualifelec IRVE (probatoire). Pas de site : page Facebook (46 abonnés) et annuaires. Attention, m-elec.eu est une autre entreprise (Montréal). Adresse Gmail au nom de la société publiée sur Qualifelec. Prospect idéal : création récente, tout est à construire.",
-   "subject": "Une question pour M.Elec",
-   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
-   "status": "Désinscrit",
    "sentAt": "2026-12-17"
   },
   {
