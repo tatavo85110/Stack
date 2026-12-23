@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T07:37:58.626Z",
+ "updatedAt": "2026-12-23T07:36:27.064Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -497,6 +497,101 @@
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire Qualifelec (data.qualifelec.fr)",
    "status": "Envoyé",
    "sentAt": "2026-12-21"
+  },
+  {
+   "company": "GCE Toitures",
+   "siren": "390681609",
+   "kind": "sans site",
+   "activity": "Travaux de couverture",
+   "city": "Sautron (44880)",
+   "headcount": "6 à 9 sal. (créée en 1993)",
+   "site": "",
+   "domain": "",
+   "email": "gcetoitures@yahoo.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 1993, 6 à 9 salariés, couvreur RGE (ardoises, isolation de toiture, fenêtres de toit). Note Google 5/5 (6 avis). Aucun site : fiche Google sans lien, annuaires et annuaire de la mairie de Sautron. Adresse Yahoo au nom de la société publiée dans l’annuaire RGE.",
+   "subject": "GCE Toitures sur Google ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "Atlantique Aménagements Isolations (AAI)",
+   "siren": "808042931",
+   "kind": "sans site",
+   "activity": "Isolation et aménagement intérieur",
+   "city": "Bouguenais (44340)",
+   "headcount": "6 à 9 sal. (créée en 2014)",
+   "site": "",
+   "domain": "",
+   "email": "aai.nantes@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 2014, 6 à 9 salariés, isolation intérieure et combles, RGE. Note Google 5/5 (5 avis). Aucun site : fiche Google sans lien, Pages Jaunes, Mappy. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
+   "subject": "Une question pour AAI",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "Atlantique Bâtiment Cloison",
+   "siren": "524673340",
+   "kind": "sans site",
+   "activity": "Cloisons et isolation",
+   "city": "Treillières (44119)",
+   "headcount": "20 à 49 sal. (créée en 2010)",
+   "site": "",
+   "domain": "",
+   "email": "abcloison@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SAS créée en 2010, 20 à 49 salariés, cloisons et isolation, RGE. Note Google 4,4/5 (5 avis). Aucun site trouvé : fiche Google sans lien, Mappy, Kompass. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
+   "subject": "Plaquiste à Treillières : on vous trouve ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "Atelier du Bois Rousseau",
+   "siren": "384847943",
+   "kind": "sans site",
+   "activity": "Menuiserie et agencement",
+   "city": "Divatte-sur-Loire (44450)",
+   "headcount": "0 sal. (créée en 1992)",
+   "site": "",
+   "domain": "",
+   "email": "atelierduboisrousseau@live.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 1992, sans salarié, menuiserie et agencement sur mesure, RGE. Note Google 5/5 (5 avis). Aucun site trouvé : page Facebook et annuaires. Adresse au nom de la société publiée dans l’annuaire RGE.",
+   "subject": "Atelier du Bois Rousseau sur Google ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "C2MV Plaquiste",
+   "siren": "500401617",
+   "kind": "sans site",
+   "activity": "Plâtrerie, cloisons et isolation",
+   "city": "Aigrefeuille-sur-Maine (44140)",
+   "headcount": "1 à 2 sal. (créée en 2007)",
+   "site": "",
+   "domain": "",
+   "email": "c2mvplaquiste@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 2007, 1 à 2 salariés, plâtrerie, cloisons, isolation, RGE. Aucun site trouvé : page Facebook, Pages Jaunes, Mappy. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
+   "subject": "Une question pour C2MV Plaquiste",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
   }
  ]
 }

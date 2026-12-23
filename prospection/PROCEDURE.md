@@ -33,6 +33,10 @@ Méthode qui marche (via Firecrawl, le conteneur n'a pas d'accès web direct) :
 3. Pas de site : `firecrawl_search` sur le nom + ville. Si le domaine de l'email existe, le scraper : un vrai site = écarter ; page d'attente / domaine vide = garder (c'est un très bon prospect). N'apparaît que sur annuaires, Facebook, pages Artizo non réclamées = garder.
 4. Ajouter à `candidats.json` (même forme que les autres) : `type: "sans site"`, `nom_commercial`, `nom_court`, `siren`, `activite`, `activite_courte` (pluriel : « électriciens »), `metier` (singulier), `ville`, `ville_courte`, `effectif`, `email`, `source_email`, `presence` (où on le trouve), `positif_contenu` (1 phrase de vrais points positifs, vérifiés), `brief` (2-3 phrases pour Mathéo), `statut: "Prêt"`. `objet` seulement si un détail permet un objet sur mesure.
 
+Source principale depuis le 2026-12-23 : annuaire officiel RGE de l'ADEME (plus de 1 000 lignes dans le 44 sans site déclaré, email publié). Scraper en `rawHtml` :
+`https://data.ademe.fr/data-fair/api/v1/datasets/liste-des-entreprises-rge-2/lines?size=300&qs=code_postal:44*%20AND%20NOT%20_exists_:site_internet&collapse=siret&select=nom_entreprise,siret,email,commune,domaine`
+Le champ site est souvent incomplet : toujours vérifier la fiche Google (Alexandria `firecrawl-maps`, `businesses/search`, champ `website`) et le registre (établissement siège non fermé).
+
 ## Objets de mail (recherche du 2026-12-04)
 Sources : Belkins 2025 (5,5 M de cold emails B2B), Gong 2025, Backlinko (12 M), Hunter.
 - 2 à 4 mots ≈ 46 % d'ouverture contre 34 % à 10 mots ; idéal 36-50 caractères (lisible en entier sur mobile).
