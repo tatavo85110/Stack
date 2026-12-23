@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T07:36:27.064Z",
+ "updatedAt": "2026-12-23T07:37:13.271Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -515,7 +515,8 @@
    "brief": "SARL créée en 1993, 6 à 9 salariés, couvreur RGE (ardoises, isolation de toiture, fenêtres de toit). Note Google 5/5 (6 avis). Aucun site : fiche Google sans lien, annuaires et annuaire de la mairie de Sautron. Adresse Yahoo au nom de la société publiée dans l’annuaire RGE.",
    "subject": "GCE Toitures sur Google ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-23"
   },
   {
    "company": "Atlantique Aménagements Isolations (AAI)",
@@ -534,7 +535,8 @@
    "brief": "SARL créée en 2014, 6 à 9 salariés, isolation intérieure et combles, RGE. Note Google 5/5 (5 avis). Aucun site : fiche Google sans lien, Pages Jaunes, Mappy. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
    "subject": "Une question pour AAI",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-23"
   },
   {
    "company": "Atlantique Bâtiment Cloison",

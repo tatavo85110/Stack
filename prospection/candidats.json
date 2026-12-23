@@ -714,7 +714,7 @@
  {
   "type": "sans site",
   "source_email": "l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-  "statut": "Prêt",
+  "statut": "Envoyé",
   "activite": "Travaux de couverture",
   "activite_courte": "couvreurs",
   "metier": "couvreur",
@@ -728,12 +728,14 @@
   "presence": "Google Maps et des annuaires (Mappy, TrustUp, Petit Futé)",
   "positif_contenu": "GCE Toitures, créée en 1993 et installée à Sautron, est reconnue RGE pour l’isolation des toitures et les fenêtres de toit, avec une note de 5/5 sur Google : de vrais atouts pour rassurer un nouveau client.",
   "brief": "SARL créée en 1993, 6 à 9 salariés, couvreur RGE (ardoises, isolation de toiture, fenêtres de toit). Note Google 5/5 (6 avis). Aucun site : fiche Google sans lien, annuaires et annuaire de la mairie de Sautron. Adresse Yahoo au nom de la société publiée dans l’annuaire RGE.",
-  "variante": 0
+  "variante": 0,
+  "date_envoi": "2026-12-23",
+  "gmail_id": "1a2a1d4c2d9df5a1"
  },
  {
   "type": "sans site",
   "source_email": "l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-  "statut": "Prêt",
+  "statut": "Envoyé",
   "activite": "Isolation et aménagement intérieur",
   "activite_courte": "professionnels de l’isolation",
   "metier": "isolation",
@@ -747,7 +749,9 @@
   "presence": "Google Maps et des annuaires (Pages Jaunes, Mappy)",
   "positif_contenu": "AAI, créée en 2014 et installée à Bouguenais, est reconnue RGE pour l’isolation des murs par l’intérieur et des combles, avec une note de 5/5 sur Google : de vrais atouts pour rassurer un nouveau client.",
   "brief": "SARL créée en 2014, 6 à 9 salariés, isolation intérieure et combles, RGE. Note Google 5/5 (5 avis). Aucun site : fiche Google sans lien, Pages Jaunes, Mappy. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
-  "variante": 1
+  "variante": 1,
+  "date_envoi": "2026-12-23",
+  "gmail_id": "1a2a1d4fbc34817f"
  },
  {
   "type": "sans site",
