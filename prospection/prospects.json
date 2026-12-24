@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T07:37:13.271Z",
+ "updatedAt": "2026-12-24T07:35:40.337Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -555,7 +555,8 @@
    "brief": "SAS créée en 2010, 20 à 49 salariés, cloisons et isolation, RGE. Note Google 4,4/5 (5 avis). Aucun site trouvé : fiche Google sans lien, Mappy, Kompass. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
    "subject": "Plaquiste à Treillières : on vous trouve ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-24"
   },
   {
    "company": "Atelier du Bois Rousseau",
@@ -574,7 +575,8 @@
    "brief": "SARL créée en 1992, sans salarié, menuiserie et agencement sur mesure, RGE. Note Google 5/5 (5 avis). Aucun site trouvé : page Facebook et annuaires. Adresse au nom de la société publiée dans l’annuaire RGE.",
    "subject": "Atelier du Bois Rousseau sur Google ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-24"
   },
   {
    "company": "C2MV Plaquiste",
@@ -592,6 +594,44 @@
    ],
    "brief": "SARL créée en 2007, 1 à 2 salariés, plâtrerie, cloisons, isolation, RGE. Aucun site trouvé : page Facebook, Pages Jaunes, Mappy. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
    "subject": "Une question pour C2MV Plaquiste",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "Bristeau SARL",
+   "siren": "431256320",
+   "kind": "sans site",
+   "activity": "Plâtrerie et isolation",
+   "city": "Rezé (44400)",
+   "headcount": "0 sal. (créée en 2000)",
+   "site": "",
+   "domain": "",
+   "email": "bristeau.sarl@hotmail.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 2000, sans salarié déclaré, plâtrerie et isolation, RGE (Qualibat). Note Google 5/5 (6 avis). Aucun site : fiche Google sans lien, Pages Jaunes, page de démonstration Artizo non réclamée. Adresse Hotmail au nom de la société publiée dans l’annuaire RGE.",
+   "subject": "Plaquiste à Rezé : on vous trouve ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "Bobois Agencement",
+   "siren": "878400274",
+   "kind": "sans site",
+   "activity": "Menuiserie et agencement",
+   "city": "Rezé (44400)",
+   "headcount": "0 sal. (créée en 2019)",
+   "site": "",
+   "domain": "",
+   "email": "boboisagencement@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 2019, sans salarié déclaré, menuiserie et agencement, RGE. Siège à Rezé, atelier à Carquefou. Aucun site trouvé : fiche Google sans lien ni avis, annuaires seulement. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
+   "subject": "Bobois Agencement sur Google ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
    "status": "Prêt"
   }

@@ -756,7 +756,7 @@
  {
   "type": "sans site",
   "source_email": "l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-  "statut": "Prêt",
+  "statut": "Envoyé",
   "activite": "Cloisons et isolation",
   "activite_courte": "plaquistes",
   "metier": "plaquiste",
@@ -770,12 +770,14 @@
   "presence": "Google Maps et des annuaires (Mappy, Kompass)",
   "positif_contenu": "Atlantique Bâtiment Cloison, créée en 2010 et installée à Treillières, est reconnue RGE pour l’isolation des murs par l’intérieur et des combles, avec une équipe de plus de vingt personnes : de vrais atouts à mettre en avant.",
   "brief": "SAS créée en 2010, 20 à 49 salariés, cloisons et isolation, RGE. Note Google 4,4/5 (5 avis). Aucun site trouvé : fiche Google sans lien, Mappy, Kompass. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
-  "variante": 2
+  "variante": 2,
+  "date_envoi": "2026-12-24",
+  "gmail_id": "1a2a6f92f4f28fa5"
  },
  {
   "type": "sans site",
   "source_email": "l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-  "statut": "Prêt",
+  "statut": "Envoyé",
   "activite": "Menuiserie et agencement",
   "activite_courte": "menuisiers",
   "metier": "menuisier",
@@ -789,7 +791,9 @@
   "presence": "Facebook, Google Maps et des annuaires (Pages Jaunes, Mappy)",
   "positif_contenu": "L’Atelier du Bois Rousseau, créé en 1992 à Barbechat, est reconnu RGE pour la pose de menuiseries extérieures, avec une note de 5/5 sur Google : de vrais atouts pour rassurer un nouveau client.",
   "brief": "SARL créée en 1992, sans salarié, menuiserie et agencement sur mesure, RGE. Note Google 5/5 (5 avis). Aucun site trouvé : page Facebook et annuaires. Adresse au nom de la société publiée dans l’annuaire RGE.",
-  "variante": 0
+  "variante": 0,
+  "date_envoi": "2026-12-24",
+  "gmail_id": "1a2a6f9ce755e140"
  },
  {
   "type": "sans site",
@@ -809,5 +813,43 @@
   "positif_contenu": "C2MV Plaquiste, créée en 2007 et installée à Aigrefeuille-sur-Maine, est reconnue RGE pour l’isolation des murs par l’intérieur et des combles : un vrai atout pour les clients qui rénovent leur maison.",
   "brief": "SARL créée en 2007, 1 à 2 salariés, plâtrerie, cloisons, isolation, RGE. Aucun site trouvé : page Facebook, Pages Jaunes, Mappy. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
   "variante": 1
+ },
+ {
+  "type": "sans site",
+  "source_email": "l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+  "statut": "Prêt",
+  "activite": "Plâtrerie et isolation",
+  "activite_courte": "plaquistes",
+  "metier": "plaquiste",
+  "nom_commercial": "Bristeau SARL",
+  "nom_court": "Bristeau SARL",
+  "siren": "431256320",
+  "ville": "Rezé (44400)",
+  "ville_courte": "Rezé",
+  "effectif": "0 sal. (créée en 2000)",
+  "email": "bristeau.sarl@hotmail.fr",
+  "presence": "Google Maps et des annuaires (Pages Jaunes, StarOfService)",
+  "positif_contenu": "Bristeau SARL, créée en 2000 et installée à Rezé, est reconnue RGE pour l’isolation intérieure et les combles, avec une note de 5/5 sur Google : de vrais atouts pour rassurer un nouveau client.",
+  "brief": "SARL créée en 2000, sans salarié déclaré, plâtrerie et isolation, RGE (Qualibat). Note Google 5/5 (6 avis). Aucun site : fiche Google sans lien, Pages Jaunes, page de démonstration Artizo non réclamée. Adresse Hotmail au nom de la société publiée dans l’annuaire RGE.",
+  "variante": 2
+ },
+ {
+  "type": "sans site",
+  "source_email": "l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+  "statut": "Prêt",
+  "activite": "Menuiserie et agencement",
+  "activite_courte": "menuisiers",
+  "metier": "menuisier",
+  "nom_commercial": "Bobois Agencement",
+  "nom_court": "Bobois Agencement",
+  "siren": "878400274",
+  "ville": "Rezé (44400)",
+  "ville_courte": "Rezé",
+  "effectif": "0 sal. (créée en 2019)",
+  "email": "boboisagencement@gmail.com",
+  "presence": "Google Maps et des annuaires (Pages Jaunes, Meilleur Artisan)",
+  "positif_contenu": "Bobois Agencement, société de menuiserie et d’agencement créée en 2019 à Rezé, est reconnue RGE : un vrai atout pour les clients qui rénovent leur maison.",
+  "brief": "SARL créée en 2019, sans salarié déclaré, menuiserie et agencement, RGE. Siège à Rezé, atelier à Carquefou. Aucun site trouvé : fiche Google sans lien ni avis, annuaires seulement. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
+  "variante": 0
  }
 ]
