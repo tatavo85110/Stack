@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T07:35:40.337Z",
+ "updatedAt": "2026-12-25T07:35:23.856Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -614,7 +614,8 @@
    "brief": "SARL créée en 2000, sans salarié déclaré, plâtrerie et isolation, RGE (Qualibat). Note Google 5/5 (6 avis). Aucun site : fiche Google sans lien, Pages Jaunes, page de démonstration Artizo non réclamée. Adresse Hotmail au nom de la société publiée dans l’annuaire RGE.",
    "subject": "Plaquiste à Rezé : on vous trouve ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-25"
   },
   {
    "company": "Bobois Agencement",
@@ -632,6 +633,44 @@
    ],
    "brief": "SARL créée en 2019, sans salarié déclaré, menuiserie et agencement, RGE. Siège à Rezé, atelier à Carquefou. Aucun site trouvé : fiche Google sans lien ni avis, annuaires seulement. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
    "subject": "Bobois Agencement sur Google ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "CA2 Menuisiers",
+   "siren": "817827777",
+   "kind": "sans site",
+   "activity": "Menuiserie bois et PVC",
+   "city": "Villepot (44110)",
+   "headcount": "1 à 2 sal. (créée en 2015)",
+   "site": "",
+   "domain": "",
+   "email": "ca2.menuisiers@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 2015, 1 à 2 salariés, menuiserie bois et PVC près de Châteaubriant, RGE (Qualibat). Note Google 4,9/5 (7 avis). Aucun site trouvé : fiche Google sans lien, page Facebook, annuaires. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
+   "subject": "Une question pour CA2 Menuisiers",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "GHR Menuiserie",
+   "siren": "534321666",
+   "kind": "sans site",
+   "activity": "Menuiserie bois et PVC",
+   "city": "Pornic (44210)",
+   "headcount": "0 sal. (créée en 2011)",
+   "site": "",
+   "domain": "",
+   "email": "ghrmenuiserie@orange.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 2011, sans salarié déclaré, menuiserie bois et PVC à Sainte-Marie-sur-Mer (Pornic), RGE (Qualibat). Aucun site ni fiche Google trouvés : annuaires seulement. Adresse Orange au nom de la société publiée dans l’annuaire RGE.",
+   "subject": "Menuisier à Pornic : on vous trouve ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
    "status": "Prêt"
   }
