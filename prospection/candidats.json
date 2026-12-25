@@ -798,7 +798,7 @@
  {
   "type": "sans site",
   "source_email": "l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-  "statut": "Prêt",
+  "statut": "Envoyé",
   "activite": "Plâtrerie, cloisons et isolation",
   "activite_courte": "plaquistes",
   "metier": "plaquiste",
@@ -812,7 +812,9 @@
   "presence": "Facebook et des annuaires (Pages Jaunes, Mappy)",
   "positif_contenu": "C2MV Plaquiste, créée en 2007 et installée à Aigrefeuille-sur-Maine, est reconnue RGE pour l’isolation des murs par l’intérieur et des combles : un vrai atout pour les clients qui rénovent leur maison.",
   "brief": "SARL créée en 2007, 1 à 2 salariés, plâtrerie, cloisons, isolation, RGE. Aucun site trouvé : page Facebook, Pages Jaunes, Mappy. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
-  "variante": 1
+  "variante": 1,
+  "date_envoi": "2026-12-25",
+  "gmail_id": "1a2ac2090786b19e"
  },
  {
   "type": "sans site",

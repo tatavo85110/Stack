@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T07:35:23.856Z",
+ "updatedAt": "2026-12-25T07:35:58.967Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -595,7 +595,8 @@
    "brief": "SARL créée en 2007, 1 à 2 salariés, plâtrerie, cloisons, isolation, RGE. Aucun site trouvé : page Facebook, Pages Jaunes, Mappy. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
    "subject": "Une question pour C2MV Plaquiste",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-25"
   },
   {
    "company": "Bristeau SARL",
