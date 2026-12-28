@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T07:34:35.022Z",
+ "updatedAt": "2026-12-28T07:35:44.252Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -674,6 +674,63 @@
    ],
    "brief": "SARL créée en 2011, sans salarié déclaré, menuiserie bois et PVC à Sainte-Marie-sur-Mer (Pornic), RGE (Qualibat). Aucun site ni fiche Google trouvés : annuaires seulement. Adresse Orange au nom de la société publiée dans l’annuaire RGE.",
    "subject": "Menuisier à Pornic : on vous trouve ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "Menuiserie du Sillon",
+   "siren": "852033489",
+   "kind": "sans site",
+   "activity": "Menuiserie bois et PVC",
+   "city": "Cordemais (44360)",
+   "headcount": "1 à 2 sal. (créée en 2019)",
+   "site": "",
+   "domain": "",
+   "email": "menuiseriedusillon@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 2019, 1 à 2 salariés, menuiserie bois, PVC et alu, portails, agencement, RGE. Note Google 5/5 (8 avis). Aucun site trouvé : fiche Google sans lien, page sur le site de la mairie, annuaires. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
+   "subject": "Menuiserie du Sillon sur Google ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "CPIM",
+   "siren": "893629824",
+   "kind": "sans site",
+   "activity": "Plâtrerie et isolation",
+   "city": "Drefféac (44530)",
+   "headcount": "3 à 5 sal. (créée en 2021)",
+   "site": "",
+   "domain": "",
+   "email": "cpim.isolation@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 2021, 3 à 5 salariés, cloisons sèches, isolation et agencement près de Pontchâteau, RGE. Note Google 5/5 (3 avis). Aucun site trouvé : fiche Google sans lien, annuaires seulement. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
+   "subject": "Une question pour CPIM",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "2R Menuiserie",
+   "siren": "889630000",
+   "kind": "sans site",
+   "activity": "Menuiserie bois et PVC",
+   "city": "Nozay (44170)",
+   "headcount": "0 sal. (créée en 2020)",
+   "site": "",
+   "domain": "",
+   "email": "menuiserie2r@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 2020 par deux associés, sans salarié déclaré, menuiserie bois et PVC, RGE. Aucun site trouvé : fiche Google sans lien, annuaires seulement. Attention : 2rmenuiserie.fr appartient à une autre société, à Mazeray. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
+   "subject": "Menuisier à Nozay : on vous trouve ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
    "status": "Prêt"
   }
