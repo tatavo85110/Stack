@@ -840,7 +840,7 @@
  {
   "type": "sans site",
   "source_email": "l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-  "statut": "Prêt",
+  "statut": "Envoyé",
   "activite": "Menuiserie et agencement",
   "activite_courte": "menuisiers",
   "metier": "menuisier",
@@ -854,12 +854,14 @@
   "presence": "Google Maps et des annuaires (Pages Jaunes, Meilleur Artisan)",
   "positif_contenu": "Bobois Agencement, société de menuiserie et d’agencement créée en 2019 à Rezé, est reconnue RGE : un vrai atout pour les clients qui rénovent leur maison.",
   "brief": "SARL créée en 2019, sans salarié déclaré, menuiserie et agencement, RGE. Siège à Rezé, atelier à Carquefou. Aucun site trouvé : fiche Google sans lien ni avis, annuaires seulement. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
-  "variante": 0
+  "variante": 0,
+  "date_envoi": "2026-12-28",
+  "gmail_id": "1a2bb926568c7793"
  },
  {
   "type": "sans site",
   "source_email": "l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-  "statut": "Prêt",
+  "statut": "Envoyé",
   "activite": "Menuiserie bois et PVC",
   "activite_courte": "menuisiers",
   "metier": "menuisier",
@@ -873,7 +875,9 @@
   "presence": "Facebook, Google Maps et des annuaires (Pages Jaunes, Mappy)",
   "positif_contenu": "CA2 Menuisiers, créée en 2015 et installée à Villepot, est reconnue RGE, avec une note de 4,9/5 sur Google : de vrais atouts pour rassurer un nouveau client.",
   "brief": "SARL créée en 2015, 1 à 2 salariés, menuiserie bois et PVC près de Châteaubriant, RGE (Qualibat). Note Google 4,9/5 (7 avis). Aucun site trouvé : fiche Google sans lien, page Facebook, annuaires. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
-  "variante": 1
+  "variante": 1,
+  "date_envoi": "2026-12-28",
+  "gmail_id": "1a2bb9266aeed43b"
  },
  {
   "type": "sans site",
