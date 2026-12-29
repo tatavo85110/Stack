@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T07:35:44.252Z",
+ "updatedAt": "2026-12-29T07:34:27.208Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -675,7 +675,8 @@
    "brief": "SARL créée en 2011, sans salarié déclaré, menuiserie bois et PVC à Sainte-Marie-sur-Mer (Pornic), RGE (Qualibat). Aucun site ni fiche Google trouvés : annuaires seulement. Adresse Orange au nom de la société publiée dans l’annuaire RGE.",
    "subject": "Menuisier à Pornic : on vous trouve ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-29"
   },
   {
    "company": "Menuiserie du Sillon",
@@ -694,7 +695,8 @@
    "brief": "SARL créée en 2019, 1 à 2 salariés, menuiserie bois, PVC et alu, portails, agencement, RGE. Note Google 5/5 (8 avis). Aucun site trouvé : fiche Google sans lien, page sur le site de la mairie, annuaires. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
    "subject": "Menuiserie du Sillon sur Google ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-29"
   },
   {
    "company": "CPIM",
