@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T07:35:44.108Z",
+ "updatedAt": "2026-12-31T07:34:37.314Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -755,7 +755,8 @@
    "brief": "SARL créée en février 2026 par deux associés, sans salarié déclaré, plâtrerie et cloisons sèches, RGE. Note Google 5/5 (9 avis). Aucun site trouvé : fiche Google sans lien, annuaires seulement. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
    "subject": "Bouchereau & Fils sur Google ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-31"
   },
   {
    "company": "Deniaud M2A",
@@ -774,7 +775,8 @@
    "brief": "SARL créée en 2009, 6 à 9 salariés, fourniture et pose de menuiseries, agencement et isolation, RGE. Aucun site trouvé : fiche Google sans lien, annuaires et page Artizo générée automatiquement. Quelques avis Pages Jaunes partagés. Adresse Orange au nom de la société publiée dans l’annuaire RGE.",
    "subject": "Une question pour Deniaud M2A",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2026-12-31"
   },
   {
    "company": "Domiso",

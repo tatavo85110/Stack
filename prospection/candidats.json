@@ -1139,7 +1139,7 @@
   "activite": "Plâtrerie et isolation",
   "activite_courte": "plaquistes",
   "metier": "plaquiste",
-  "statut": "Prêt",
+  "statut": "Envoyé",
   "nom_commercial": "Bouchereau & Fils",
   "nom_court": "Bouchereau & Fils",
   "siren": "100704337",
@@ -1150,7 +1150,9 @@
   "presence": "Google Maps et des annuaires (Pages Jaunes, Mappy)",
   "positif_contenu": "Bouchereau & Fils, créée en 2026 et installée à Divatte-sur-Loire, est déjà reconnue RGE, avec une note de 5/5 sur Google : un très beau démarrage, et de vrais atouts pour rassurer un nouveau client.",
   "brief": "SARL créée en février 2026 par deux associés, sans salarié déclaré, plâtrerie et cloisons sèches, RGE. Note Google 5/5 (9 avis). Aucun site trouvé : fiche Google sans lien, annuaires seulement. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
-  "variante": 0
+  "variante": 0,
+  "date_envoi": "2026-12-31",
+  "gmail_id": "1a2cb058bfdc5386"
  },
  {
   "type": "sans site",
@@ -1158,7 +1160,7 @@
   "activite": "Menuiserie bois et PVC",
   "activite_courte": "menuisiers",
   "metier": "menuisier",
-  "statut": "Prêt",
+  "statut": "Envoyé",
   "nom_commercial": "Deniaud M2A",
   "nom_court": "Deniaud M2A",
   "siren": "517806964",
@@ -1169,7 +1171,9 @@
   "presence": "Google Maps et des annuaires (Pages Jaunes, Mappy)",
   "positif_contenu": "Deniaud M2A, créée en 2009 et installée au Bignon, est reconnue RGE : l'expérience et la certification sont de vrais atouts pour les clients qui rénovent leur maison.",
   "brief": "SARL créée en 2009, 6 à 9 salariés, fourniture et pose de menuiseries, agencement et isolation, RGE. Aucun site trouvé : fiche Google sans lien, annuaires et page Artizo générée automatiquement. Quelques avis Pages Jaunes partagés. Adresse Orange au nom de la société publiée dans l’annuaire RGE.",
-  "variante": 1
+  "variante": 1,
+  "date_envoi": "2026-12-31",
+  "gmail_id": "1a2cb058dab94b99"
  },
  {
   "type": "sans site",
