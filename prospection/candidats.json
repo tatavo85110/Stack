@@ -1181,7 +1181,7 @@
   "activite": "Plâtrerie et isolation",
   "activite_courte": "plaquistes",
   "metier": "plaquiste",
-  "statut": "Prêt",
+  "statut": "Envoyé",
   "nom_commercial": "Domiso",
   "nom_court": "Domiso",
   "siren": "830376869",
@@ -1192,7 +1192,9 @@
   "presence": "des annuaires (Pages Jaunes, annuaires RGE)",
   "positif_contenu": "Domiso, créée en 2017 et installée à Héric, est reconnue RGE pour l'isolation : un vrai atout pour les clients qui rénovent leur maison.",
   "brief": "SARL créée en 2017, 1 à 2 salariés, plâtrerie, cloisons sèches et isolation, RGE. Aucun site ni fiche Google trouvés, annuaires seulement. domiso.fr n’affiche aucun site (erreur 404), propriétaire inconnu. Adresse au nom de la société publiée dans l’annuaire RGE.",
-  "variante": 2
+  "variante": 2,
+  "date_envoi": "2027-01-01",
+  "gmail_id": "1a2d02c1717ca952"
  },
  {
   "type": "sans site",
@@ -1200,7 +1202,7 @@
   "activite": "Plâtrerie et isolation",
   "activite_courte": "plaquistes",
   "metier": "plaquiste",
-  "statut": "Prêt",
+  "statut": "Envoyé",
   "nom_commercial": "DCP",
   "nom_court": "DCP",
   "siren": "903701589",
@@ -1211,7 +1213,9 @@
   "presence": "Google Maps et des annuaires (Pages Jaunes)",
   "positif_contenu": "DCP, créée en 2021 et installée à Moisdon-la-Rivière, est reconnue RGE et réalise aussi bien les cloisons que l'isolation et les menuiseries : de vrais atouts pour les clients qui rénovent leur maison.",
   "brief": "SARL créée en 2021 par deux associés, 1 à 2 salariés, plaquiste, isolation et menuiserie près de Châteaubriant, RGE. Aucun site trouvé : fiche Google sans lien, annuaires et site de la mairie. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
-  "variante": 0
+  "variante": 0,
+  "date_envoi": "2027-01-01",
+  "gmail_id": "1a2d02c185a25a32"
  },
  {
   "type": "sans site",

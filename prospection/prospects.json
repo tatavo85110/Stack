@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T07:34:37.314Z",
+ "updatedAt": "2027-01-01T07:34:56.066Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -795,7 +795,8 @@
    "brief": "SARL créée en 2017, 1 à 2 salariés, plâtrerie, cloisons sèches et isolation, RGE. Aucun site ni fiche Google trouvés, annuaires seulement. domiso.fr n’affiche aucun site (erreur 404), propriétaire inconnu. Adresse au nom de la société publiée dans l’annuaire RGE.",
    "subject": "Plaquiste à Héric : on vous trouve ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2027-01-01"
   },
   {
    "company": "DCP",
@@ -814,7 +815,8 @@
    "brief": "SARL créée en 2021 par deux associés, 1 à 2 salariés, plaquiste, isolation et menuiserie près de Châteaubriant, RGE. Aucun site trouvé : fiche Google sans lien, annuaires et site de la mairie. Adresse Gmail au nom de la société publiée dans l’annuaire RGE.",
    "subject": "DCP sur Google ?",
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
-   "status": "Prêt"
+   "status": "Envoyé",
+   "sentAt": "2027-01-01"
   }
  ]
 }
