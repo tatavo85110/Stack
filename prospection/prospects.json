@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T07:34:56.066Z",
+ "updatedAt": "2027-01-01T07:36:24.497Z",
  "prospects": [
   {
    "company": "Atlantique Électricité Services (AES)",
@@ -817,6 +817,63 @@
    "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
    "status": "Envoyé",
    "sentAt": "2027-01-01"
+  },
+  {
+   "company": "Coindet Peinture",
+   "siren": "818378549",
+   "kind": "sans site",
+   "activity": "Peinture et isolation",
+   "city": "Saint-Père-en-Retz (44320)",
+   "headcount": "3 à 5 sal. (créée en 2016)",
+   "site": "",
+   "domain": "",
+   "email": "coindetpeinture@orange.fr",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 2016, 3 à 5 salariés, peinture, revêtements et isolation, RGE. Aucun site trouvé : fiche Google sans lien (5/5, 2 avis), annuaires seulement. Adresse Orange au nom de la société publiée dans l’annuaire RGE. Pas d'opposition à la prospection signalée sur Pappers.",
+   "subject": "Une question pour Coindet Peinture",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "S'Pace Réno",
+   "siren": "913128823",
+   "kind": "sans site",
+   "activity": "Plâtrerie et isolation",
+   "city": "Crossac (44160)",
+   "headcount": "0 sal. (créée en 2022)",
+   "site": "",
+   "domain": "",
+   "email": "spacereno44@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "EURL créée en 2022, sans salarié, plâtrerie et isolation, RGE. Aucun site trouvé : la fiche Google (5/5, 5 avis) renvoie vers une page Facebook. Adresse Gmail au nom de la société publiée dans l’annuaire RGE. Pas d'opposition à la prospection signalée sur Pappers.",
+   "subject": "Plaquiste à Crossac : on vous trouve ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
+  },
+  {
+   "company": "Voican Construction et Rénovation",
+   "siren": "752043844",
+   "kind": "sans site",
+   "activity": "Rénovation, plâtrerie et maçonnerie",
+   "city": "Grandchamp-des-Fontaines (44119)",
+   "headcount": "6 à 9 sal. (créée en 2012)",
+   "site": "",
+   "domain": "",
+   "email": "plaquiste.voican@gmail.com",
+   "scores": {},
+   "issues": [
+    "Aucun site internet à son nom"
+   ],
+   "brief": "SARL créée en 2012, 6 à 9 salariés, maçonnerie, plâtrerie et rénovation, RGE. Aucun site trouvé : fiche Google sans lien (4,4/5, 7 avis), annuaires et page LinkedIn vide. Adresse Gmail au nom de la société publiée dans l’annuaire RGE. Pas d'opposition à la prospection signalée sur Pappers.",
+   "subject": "Voican Construction sur Google ?",
+   "dataSource": "Annuaire des Entreprises (INSEE/INPI) ; adresse publiée sur l'annuaire officiel RGE de l'ADEME (data.ademe.fr)",
+   "status": "Prêt"
   }
  ]
 }
